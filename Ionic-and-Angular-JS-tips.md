@@ -37,3 +37,24 @@ window.onorientationchange = function () {
         console.log("********Computed Dev Width & Height as" + $rootScope.devWidth + "*" + $rootScope.devHeight);
     }
 ```
+
+* Use services/ factories to share data between controllers. Makes your code more modular
+
+* If you are using state functions to block certain views on pre-conditions (example, you can't go to view X unless you log in), and are facing the odd "digest loop" problem, there seems to be a bug. This is what works:
+
+in .config in app.js:
+```
+ $urlRouterProvider.otherwise( function($injector, $location) {
+            var $state = $injector.get("$state");
+            $state.go("<your default state>");
+        });
+```
+And in your 
+```
+ $rootScope.$on('$stateChangeStart', function (event, toState, toParams) {
+```
+This:
+```
+event.preventDefault();
+            $state.transitionTo('login');
+```

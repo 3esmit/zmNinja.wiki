@@ -12,3 +12,6 @@
 
 (*) == ZoneMinder APIs don't yet support them fully. Need to wait for Kyle Johnson to work on them
 Track progress here: https://github.com/ZoneMinder/ZoneMinder/issues/799
+
+## Other pages of interest
+[Angular, Ionic tips](https://github.com/arjunroychowdhury/zmNinja/wiki/Ionic-and-Angular-JS-tips)

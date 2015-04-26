@@ -69,3 +69,15 @@ event.preventDefault();
     $cordovaSplashscreen.hide()
   }, 5000)
 ```
+
+* An easy way to call controller functions inside the HTML templates is simply to add that function to the $scope variable inside its controller. For example, for foo.html and controller fooCtrl.js, do this in fooCtrl.js:
+```
+ $scope.generateChart = function (chartTitle) {
+<whatever>
+}
+```
+and in your foo.html
+```
+{{generateChart('All Events')}}
+```
+BE CAREFUL: if you are updating scope elements for display this can easily get into a digest loop and crash

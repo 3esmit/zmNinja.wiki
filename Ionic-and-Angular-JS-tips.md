@@ -2,6 +2,8 @@ A collection of various things I learned along the way. Of interest to new devel
 
 * Stop! Read all the links here: http://ionicframework.com/docs/overview/, specifically the CSS, Javascript and CLI links or you'll land up re-inventing the wheel
 
+* Use <code>ionic serve</code> to test your app right in the browser. Saves you a lot of time
+
 * If you need to display ver large lists, don't be dismayed by browser performance. The fine folks @ ionic have a near native performance solution for that situation - instead of lists, use ionic collections. http://ionicframework.com/docs/api/directive/collectionRepeat/
 
 * You don't need to generate icons for all platforms. Just create a large enough splash and icon png and use <code>ionic resources</code> http://ionicframework.com/docs/cli/icon-splashscreen.html
@@ -18,3 +20,20 @@ A collection of various things I learned along the way. Of interest to new devel
 ```
 
 * If you need a side menu app, or a tab bar app etc, don't start from scratch. Use ionic templates https://github.com/driftyco 
+
+* If you are looking at dynamic graphs, look at tc-chartjs & chartjs or google graphs. Both are great. I used D3 as well but had issues with it not refreshing/being responsive. I used nvd3. I finally settled with google charts - lots of options, but tc-chartjs was the easiest
+
+* Angular JS is heavily events based. You need to program to optimize fast loading views --> use promises ! understand them well!
+
+* Go easy on using route resolves --> I use them today only for a small http get. If you wait for too long, a view won't load and that is not good UX. Its better to load a view, show a loader and then load
+
+* I found this to be the most compatible way to capture orientation changes across platforms (I discovered ngCordova later -- maybe that offers a better mechanism)
+```
+window.onorientationchange = function () {
+        console.log("**ORIENTATION CHANGE**");
+        var pixelRatio = window.devicePixelRatio || 1;
+        $rootScope.devWidth = ((window.innerWidth > 0) ? window.innerWidth : screen.width);
+        $rootScope.devHeight = ((window.innerHeight > 0) ? window.innerHeight : screen.height);
+        console.log("********Computed Dev Width & Height as" + $rootScope.devWidth + "*" + $rootScope.devHeight);
+    }
+```

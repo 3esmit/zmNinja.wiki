@@ -19,6 +19,7 @@ A collection of various things I learned along the way. Of interest to new devel
     </script>
 ```
 
+
 * If you need a side menu app, or a tab bar app etc, don't start from scratch. Use ionic templates https://github.com/driftyco 
 
 * If you are looking at dynamic graphs, look at tc-chartjs & chartjs or google graphs. Both are great. I used D3 as well but had issues with it not refreshing/being responsive. I used nvd3. I finally settled with google charts - lots of options, but tc-chartjs was the easiest
@@ -59,3 +60,12 @@ event.preventDefault();
             $state.transitionTo('login');
 ```
 
+* Using config.xml to change splash screen timing doesn't work. Install ngCordova, change config.xml to always show the splash screen and then do this in app.run and specify your own timeout
+
+```
+.run(function ($ionicPlatform, $ionicPopup, $rootScope, $state, ZMDataModel,$cordovaSplashscreen) {
+
+    setTimeout(function() {
+    $cordovaSplashscreen.hide()
+  }, 5000)
+```

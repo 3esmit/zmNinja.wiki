@@ -6,11 +6,11 @@ A collection of various things I learned along the way. Of interest to new devel
 
 * Don't load the HTML body till Angular initializes - if you do that, then the screen will jump around after the status bar shows up. To avoid that, don't tag your body with ng-app. Inject it after ionic is ready. For example, this is what I added at the end of my index.html
 
-<pre>
+<pre><code>
 <script>
         window.ionic.Platform.ready(function () {
             console.log("******* PLATFORM READY ****");
             angular.bootstrap(document, ['zmApp']);
         });
     </script>
-</pre>
+</code></pre>

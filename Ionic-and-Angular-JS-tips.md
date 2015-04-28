@@ -81,3 +81,5 @@ and in your foo.html
 {{generateChart('All Events')}}
 ```
 BE CAREFUL: if you are updating scope elements for display this can easily get into a digest loop and crash
+
+* If you want to add pinch and zoom to images, it's as simple as adding the <ion-scroll> directive to your container - and set has-bouncing to false to remove the web page look

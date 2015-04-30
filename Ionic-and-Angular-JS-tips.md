@@ -83,3 +83,25 @@ and in your foo.html
 BE CAREFUL: if you are updating scope elements for display this can easily get into a digest loop and crash
 
 * If you want to add pinch and zoom to images, it's as simple as adding the <code><ion-scroll></code> directive to your container - and set has-bouncing to false to remove the web page look
+
+* Use Angular directives to trap image loading scenarios so you can add text to avoid empty screens when loading
+Example:
+```
+ <img  imageonload="finishedLoadingImage()" ng-src="{{LoginData.url}}/cgi-bin/zms?mode=jpeg&amp;monitor={{monitorId}}&maxfps=3&buffer=1000&user={{LoginData.username}}&pass={{LoginData.password}}&rand={{rand}}" width="100%"  />
+```
+And the directive in app.js
+```
+.directive('imageonload', function() {
+        return {
+            restrict: 'A',
+            link: function(scope, element, attrs) {
+                element.bind('load', function() {
+                    //call the function that was passed
+                    scope.$apply(attrs.imageonload);
+                });
+            },
+            
+            
+        };
+    })
+````

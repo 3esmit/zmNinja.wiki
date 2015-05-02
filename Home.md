@@ -1,16 +1,20 @@
 ## Features
+* Tested on iOS and Android
 * Montage view - slide to change live view size
 * View Events footage
 * Events view - per monitor or all Events
+* Pause/Play/Next/Previous support for Events view
+* Pinch and Zoom support for Monitor live view and Events view
 * Monitor view - status of various camera monitors
 * Simulation Mode - get started right away without connecting to ZoneMinder
-* Works in iOS devices and should work on all Android devices too (Need to test Android)
+
 
 
 ## Wish List
 * Event view filters based on time (*)
 * Monitor/Event CRUD operations (*)
 * ~~View Events footage~~
+* ~~Make it work for Android~~
 
 (*) == ZoneMinder APIs don't yet support them fully. Need to wait for Kyle Johnson to work on them
 Track progress here: https://github.com/ZoneMinder/ZoneMinder/issues/799

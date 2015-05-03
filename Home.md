@@ -2,7 +2,7 @@
 * Tested on iOS and Android
 * Montage view - slide to change live view size
 * View Events footage
-* Events view - per monitor or all Events
+* Events view - per monitor or all Events (with infinite-scrolling)
 * Pause/Play/Next/Previous support for Events view
 * Pinch and Zoom support for Monitor live view and Events view
 * Monitor view - status of various camera monitors

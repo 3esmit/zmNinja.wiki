@@ -111,4 +111,14 @@ http://blog.ionic.io/crosswalk-comes-to-ionic/ --> It basically bundles a high p
 
 * Chrome has a problem with multiple http sockets that don't close - typically the case with dynamic img src urls. iOS handles it perfectly. The solution is not to use img src with dynamic images being pushed. Grab a frame and write a $interval to refresh that img-src https://github.com/arjunroychowdhury/zmNinja/issues/7
 
-
+* If you need to navigate to external links and don't want to mess up your app's web view,
+```
+cordova plugin add cordova-plugin-inappbrowser
+```
+and then 
+```
+<ion-item>
+            <h2><b>I want to contribute!</b></h2>
+        Awesome. <a  href="#" onclick="window.open('http://github.com/arjunroychowdhury/zmNinja', '_blank', 'location=yes'); return false;"> Grab</a> the source code!
+        </ion-item>
+```

@@ -126,3 +126,11 @@ and then
 * If you need to implement pagination while scrolling, don't re-invent the wheel. ion-collection plus ionic-infinite-scroll offers blazing fast performance!
 
 * Chrome (as of today) has a problem if you open too many HTTP/TCP streams that stay open for a long time. This puts HTTP requests into pending state and it never recovers till you restart the app. The work around is to close TCP connections soon: https://code.google.com/p/chromium/issues/detail?id=234779
+
+* If you need date arithmetic and don't want to deal with the vagaries of browser specific issues, just use http://momentjs.com. Here is how simple it is to do date math:
+
+```
+var cur = moment();
+            endDate = cur.format("YYYY-MM-DD hh:mm:ss");
+            startDate = cur.subtract(hrs, 'hours').format("YYYY-MM-DD hh:mm:ss");
+```

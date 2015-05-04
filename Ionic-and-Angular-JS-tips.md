@@ -122,3 +122,7 @@ and then
         Awesome. <a  href="#" onclick="window.open('http://github.com/arjunroychowdhury/zmNinja', '_blank', 'location=yes'); return false;"> Grab</a> the source code!
         </ion-item>
 ```
+
+* If you need to implement pagination while scrolling, don't re-invent the wheel. ion-collection plus ionic-infinite-scroll offers blazing fast performance!
+
+* Chrome (as of today) has a problem if you open too many HTTP/TCP streams that stay open for a long time. This puts HTTP requests into pending state and it never recovers till you restart the app. The work around is to close TCP connections soon: https://code.google.com/p/chromium/issues/detail?id=234779

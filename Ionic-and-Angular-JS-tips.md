@@ -131,6 +131,6 @@ and then
 
 ```
 var cur = moment();
-            endDate = cur.format("YYYY-MM-DD hh:mm:ss");
-            startDate = cur.subtract(hrs, 'hours').format("YYYY-MM-DD hh:mm:ss");
+endDate = cur.format("YYYY-MM-DD hh:mm:ss");
+startDate = cur.subtract(hrs, 'hours').format("YYYY-MM-DD hh:mm:ss");
 ```

@@ -17,7 +17,7 @@
 * ~~View Events footage~~
 * ~~Make it work for Android~~
 
-(*) == ZoneMinder APIs don't yet support them fully. Need to wait for Kyle Johnson to work on them
+(*) == ZoneMinder APIs don't yet support them fully. 
 Track progress here: https://github.com/ZoneMinder/ZoneMinder/issues/799
 
 ## Other pages of interest

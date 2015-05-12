@@ -7,6 +7,7 @@
 * Pause/Play/Next/Previous support for Events view
 * Pinch and Zoom support for Monitor live view and Events view
 * Monitor view - status of various camera monitors
+* Start/Stop/Restart ZM
 * Simulation Mode - get started right away without connecting to ZoneMinder
 
 
@@ -16,6 +17,7 @@
 * Monitor/Event CRUD operations (*)
 * ~~View Events footage~~
 * ~~Make it work for Android~~
+* ~~Start/Stop/Restart ZM~~~
 
 (*) == ZoneMinder APIs don't yet support them fully. 
 Track progress here: https://github.com/ZoneMinder/ZoneMinder/issues/799

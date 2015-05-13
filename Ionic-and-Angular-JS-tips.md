@@ -134,3 +134,6 @@ var cur = moment();
 endDate = cur.format("YYYY-MM-DD hh:mm:ss");
 startDate = cur.subtract(hrs, 'hours').format("YYYY-MM-DD hh:mm:ss");
 ```
+
+* Use the cordova keyboard plugin - adjustments/hiding/scroll-bouncing are better with it 
+```cordova plugin add com.ionic.keyboard```

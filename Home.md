@@ -1,6 +1,7 @@
 ## Features
 * Tested on iOS and Android
 * Montage view - slide to change live view size
+* Change Monitor modes/enable/disable
 * View Events footage
 * Events view - per monitor or all Events (with infinite-scrolling)
 * Events view - all, last hour, last day, last week
@@ -13,14 +14,14 @@
 
 
 ## Wish List
-* ~~Event view filters based on time (*)~~
-* Monitor/Event CRUD operations (*)
+* ~~Event view filters based on time~~
+* ~~Monitor~~/Event CRUD operations
 * ~~View Events footage~~
 * ~~Make it work for Android~~
 * ~~Start/Stop/Restart ZM~~~
 
-(*) == ZoneMinder APIs don't yet support them fully. 
-Track progress here: https://github.com/ZoneMinder/ZoneMinder/issues/799
+~~(*) == ZoneMinder APIs don't yet support them fully. ~~
+Track ZM API progress here: https://github.com/ZoneMinder/ZoneMinder/issues/799
 
 ## Other pages of interest
 [Angular, Ionic tips](https://github.com/arjunroychowdhury/zmNinja/wiki/Ionic-and-Angular-JS-tips)

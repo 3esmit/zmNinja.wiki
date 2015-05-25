@@ -10,6 +10,7 @@
 * Monitor view - status of various camera monitors
 * Start/Stop/Restart ZM
 * Simulation Mode - get started right away without connecting to ZoneMinder
+* Pan/Tilt/Zoom
 
 
 

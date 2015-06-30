@@ -18,7 +18,7 @@
 Please read this: https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API---security
 
 ##Compiling from Source
-Please read this
+Please read this https://github.com/pliablepixels/zmNinja/wiki/Compiling-zmNinja-from-Source
 
 ## Wish List
 * ~~Event view filters based on time~~

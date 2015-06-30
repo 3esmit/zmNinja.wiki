@@ -223,7 +223,7 @@ Now go ahead and edit **/etc/zm/apache.conf** and make sure these lines are UNCO
 
 Now try curl http://localhost/zm/api/host/getVersion.json
 
-This should now **fail** with in invalid user
+This should now **fail** with an invalid user
 
 Now try 
 

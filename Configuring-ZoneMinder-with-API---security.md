@@ -141,8 +141,19 @@ chown -R www-data:www-data /usr/local/share/zoneminder/www
 This should already be done, but if not:
 Edit
 **/usr/local/share/zoneminder/www/api/.htaccess**
-**and /usr/local/share/zoneminder/www/api/app/.htaccess**
+AND **/usr/local/share/zoneminder/www/api/app/.htaccess**
 Add the line: `RewriteBase /zm/api` in them
+
+For example, this is what /usr/local/share/zoneminder/www/api/.htaccess would look like 
+
+```bash
+<IfModule mod_rewrite.c>
+   RewriteEngine on
+   RewriteRule ^$ app/webroot/ [L]
+   RewriteRule (.*) app/webroot/$1 [L]
+RewriteBase /zm/api
+</IfModule>
+```
 
 ```bash
 service apache2 restart

@@ -11,9 +11,7 @@ The rest of the instructions assume Ubuntu 14.04. You will have to adapt to your
 
 ```
 sudo apt-get update
-
 sudo apt-get install cmake git
-
 sudo aptitude install -y apache2 mysql-server php5 php5-mysql build-essential libmysqlclient-dev libssl-dev libbz2-dev libpcre3-dev libdbi-perl libarchive-zip-perl libdate-manip-perl libdevice-serialport-perl libmime-perl libpcre3 libwww-perl libdbd-mysql-perl libsys-mmap-perl yasm automake autoconf libjpeg8-dev libjpeg8 apache2-mpm-prefork libapache2-mod-php5 php5-cli libphp-serialization-perl libgnutls-dev libjpeg8-dev libavcodec-dev libavformat-dev libswscale-dev libavutil-dev libv4l-dev libtool ffmpeg libnetpbm10-dev libavdevice-dev libmime-lite-perl dh-autoreconf dpatch policykit-1 libpolkit-gobject-1-dev  libextutils-pkgconfig-perl libcurl3 libvlc-dev libcurl4-openssl-dev cakephp curl
 ```
 
@@ -41,13 +39,10 @@ sudo make install
 
 This will install ZM to /usr/local/share/zoneminder/
 
+(replace abc123/root with your ZM DB password/username)
 ```
 sudo ./zmlinkcontent.sh
-```
-```
 mysql -uroot -pabc123 <db/zm_create.sql 
-```
-```
 sudo cp scripts/zm /etc/init.d/
 ```
 
@@ -215,4 +210,3 @@ curl http://foo:abc123@localhost/zm/api/host/getVersion.json
 (replace foo/abc123 with the user/password you created)
 
 And it should work
-

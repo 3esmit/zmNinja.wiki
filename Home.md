@@ -1,3 +1,4 @@
+
 ## Features
 * Tested on iOS and Android
 * Montage view - slide to change live view size
@@ -13,6 +14,8 @@
 * Pan/Tilt/Zoom
 
 
+##Setting up ZM with APIs
+Please read this: https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API---security
 
 ## Wish List
 * ~~Event view filters based on time~~
@@ -21,8 +24,7 @@
 * ~~Make it work for Android~~
 * ~~Start/Stop/Restart ZM~~~
 
-~~(*) == ZoneMinder APIs don't yet support them fully. ~~
-Track ZM API progress here: https://github.com/ZoneMinder/ZoneMinder/issues/799
+
 
 ## Other pages of interest
 [Angular, Ionic tips](https://github.com/arjunroychowdhury/zmNinja/wiki/Ionic-and-Angular-JS-tips)

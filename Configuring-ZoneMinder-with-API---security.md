@@ -3,6 +3,8 @@
 As of Jun 30, 2015, there is no package available with APIs. You need to install from source.
 The rest of the instructions assume Ubuntu 14.04. You will have to adapt to your distro.
 
+
+
 This wiki covers both how to install ZM and then set up the APIs
 
 ####Cmake install instructions for Zoneminder 
@@ -48,7 +50,7 @@ mysql -uroot -pabc123 <db/zm_create.sql
 sudo cp scripts/zm /etc/init.d/
 ```
 
-Edit /etc/init.d/zm:
+Edit **/etc/init.d/zm**:
 
 * Comment out the lines that say “status httpd” and “status mysqld” (around line 115 & 116)
 * change LOCKFILE to /var/lock/zm (around in 15)
@@ -106,7 +108,7 @@ ScriptAlias /cgi-bin /usr/local/libexec/zoneminder/cgi-bin
     </Directory>
 ```
 
-Add this to /etc/apache2/apache2.conf
+Add this to **/etc/apache2/apache2.conf**
 
 ```
 <Directory /usr/local/share>
@@ -121,7 +123,7 @@ Add this to /etc/apache2/apache2.conf
 
 ```
 
-Now edit /etc/apache2/conf-available/serve-cgi-bin.conf
+Now edit **/etc/apache2/conf-available/serve-cgi-bin.conf**
 If there is a ScriptAlias line, comment it
 (for example ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/)
 
@@ -144,8 +146,8 @@ chown -R www-data:www-data /usr/local/share/zoneminder/www
 ```
 
 Edit
-/usr/local/share/zoneminder/www/api/.htaccess
-and /usr/local/share/zoneminder/www/api/app/.htaccess
+**/usr/local/share/zoneminder/www/api/.htaccess**
+**and /usr/local/share/zoneminder/www/api/app/.htaccess**
 Add the line: 
 ```
 RewriteBase /zm/api

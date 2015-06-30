@@ -17,6 +17,9 @@
 ##Setting up ZM with APIs
 Please read this: https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API---security
 
+##Compiling from Source
+Please read this
+
 ## Wish List
 * ~~Event view filters based on time~~
 * ~~Monitor~~/Event CRUD operations

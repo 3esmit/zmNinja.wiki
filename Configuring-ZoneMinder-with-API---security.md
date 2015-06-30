@@ -141,7 +141,7 @@ Add this to **/etc/apache2/apache2.conf**
 ```
 
 Now edit **/etc/apache2/conf-available/serve-cgi-bin.conf**
-If there is a ScriptAlias line, comment it
+If there is a ScriptAlias line, comment it out
 (for example ScriptAlias /cgi-bin/ /usr/lib/cgi-bin/)
 
 
@@ -163,7 +163,7 @@ Once logged in, enable OPT_AUTH, log in with admin/admin and set up your monitor
 
 > chown -R www-data:www-data /usr/local/share/zoneminder/www
 
-
+This should already be done, but if not:
 Edit
 **/usr/local/share/zoneminder/www/api/.htaccess**
 **and /usr/local/share/zoneminder/www/api/app/.htaccess**

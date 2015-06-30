@@ -17,7 +17,7 @@
 ##Setting up ZM with APIs
 Please read this: https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API---security
 
-##Compiling from Source
+##Compiling zmNinja from Source
 Please read this https://github.com/pliablepixels/zmNinja/wiki/Compiling-zmNinja-from-Source
 
 ## Wish List

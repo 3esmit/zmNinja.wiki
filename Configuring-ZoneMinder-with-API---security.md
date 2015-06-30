@@ -50,18 +50,12 @@ sudo cp scripts/zm /etc/init.d/
 
 Edit /etc/init.d/zm:
 
-Comment out the lines that say “status httpd” and “status mysqld” (around line 115 & 116)
-change LOCKFILE to /var/lock/zm (around in 15)
-
-Comment out “. /etc/rc.d/init.d/functions” (around line 10)
-
-line 53 and 66 - the ones that say $“Starting $prog” and $“Stopping $prog” - remove the ‘$’ in front if you want
-
-In start() (around line 32) add a 
-sleep 5
-right at the start (around line 32)
-around line 68, in function stop()
-Change
+* Comment out the lines that say “status httpd” and “status mysqld” (around line 115 & 116)
+* change LOCKFILE to /var/lock/zm (around in 15)
+* Comment out “. /etc/rc.d/init.d/functions” (around line 10)
+* line 53 and 66 - the ones that say $“Starting $prog” and $“Stopping $prog” - remove the ‘$’ in front if you want
+* In start() (around line 32) add a ``sleep 5`` right at the start (around line 32)
+* around line 68, in function stop() Change
 ```
  $RETVAL = 0 ] && success || failure
 ```
@@ -70,7 +64,7 @@ to
 [ $RETVAL = 0 ] && echo success
 [ $RETVAL != 0 ] && echo failure
 ```
-Do the same thing for function stop() around line 56
+* Do the same thing for function stop() around line 56
 
 ```
 sudo mkdir -p /etc/zm

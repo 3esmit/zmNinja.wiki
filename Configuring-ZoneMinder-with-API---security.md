@@ -55,8 +55,8 @@ Edit **/etc/init.d/zm**:
 * Comment out `. /etc/rc.d/init.d/functions` (around line 10)
 * line 53 and 66 - the ones that say `$“Starting $prog”` and `$“Stopping $prog”` - remove the ‘$’ in front
 * In `start()` (around line 32) add a `sleep 5` right at the start (around line 32)
-* around line 68, in function stop() Change `[$RETVAL = 0 ] && success || failure` to
-``bash
+* around line 68, in function `stop()` Change `[$RETVAL = 0 ] && success || failure` to
+```bash
 [ $RETVAL = 0 ] && echo success
 [ $RETVAL != 0 ] && echo failure
 ```

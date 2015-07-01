@@ -36,13 +36,16 @@ ionic serve -c
 
 The app should now load up in a browser
 
-To compile for iOS:
+To compile a debug build for iOS:
 ```bash
 ionic build ios
 ```
+This does not produce an iOS ready ipa. What you need to do then is to open `platforms/ios/zmNinja.xcodeproj`
+in Xcode. Then go to Project -> General, enable all these options as below and the compile and deploy on your device
+![](http://www.pbase.com/arjunrc/image/160606356/medium.jpg)
 
 
-To compile for Android:
+To compile a debug build for Android:
 ```bash
 ionic build android
 ```
@@ -51,3 +54,4 @@ This should produce an APK file. To install it on your phone over adb, you'd do 
 ```bash
 adb install -r platforms/android/build/outputs/apk/android-armv7-debug.apk
 ```
+

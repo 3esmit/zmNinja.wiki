@@ -135,7 +135,7 @@ Once logged in, enable OPT_AUTH, log in with admin/admin and set up your monitor
 sudo apt-get install cakephp
 sudo a2enmod rewrite
 sudo service apache2 restart
-chown -R www-data:www-data /usr/local/share/zoneminder/www
+sudo chown -R www-data:www-data /usr/local/share/zoneminder/www
 ```
 
 This should already be done, but if not:

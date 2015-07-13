@@ -134,7 +134,7 @@ Once logged in, enable OPT_AUTH, log in with admin/admin and set up your monitor
 ```bash
 sudo apt-get install cakephp
 sudo a2enmod rewrite
-service apache2 restart
+sudo service apache2 restart
 chown -R www-data:www-data /usr/local/share/zoneminder/www
 ```
 
@@ -156,7 +156,7 @@ RewriteBase /zm/api
 ```
 
 ```bash
-service apache2 restart
+sudo service apache2 restart
 ```
 
 Try out the API. 

@@ -159,6 +159,15 @@ RewriteBase /zm/api
 sudo service apache2 restart
 ```
 
+Next up do the following
+```
+cd /usr/local/share/zoneminder/www/api/app
+rm -fr Plugin/Crud/
+curl -sS https://getcomposer.org/installer | php
+./composer.phar require friendsofcake/crud:~3.0
+```
+
+
 Try out the API. 
 
 ```bash

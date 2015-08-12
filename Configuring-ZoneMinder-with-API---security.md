@@ -1,6 +1,6 @@
 #ZoneMinder installation with APIs 
 
-As of `Jun 30, 2015`, there is no package available with APIs. You need to install from source.
+As of `Aug 12, 2015`, there is no package available with APIs. You need to install from source.
 The rest of the instructions assume Ubuntu 14.04. You will have to adapt to your distro.
 
 This wiki covers both how to install ZM and then set up the APIs
@@ -185,43 +185,4 @@ You should get something like
 
 #####Adding Security to APIs
 
-This just adds a basic layer of security till ZM devs integrate
-API auth into ZM auth
-
-In this example, we will configure a user called ‘apiuser’ and store
-credentials in  **/usr/local/share/zoneminder/www/password**
-Feel free to use any other name and location
-
-```bash
-sudo apt-get install apache2-utils
-mkdir -p /usr/local/share/zoneminder/www/password
-htpasswd -c /usr/local/share/zoneminder/www/password/auth apiuser
-```
-
-This will ask you for a password, go ahead and type in your password
-
-This will then create **/usr/local/share/zoneminder/www/password** with your password hash
-Now go ahead and edit **/etc/zm/apache.conf** and make sure these lines are **UNCOMMENTED**
-
-```bash
-    AuthType Basic
-    AuthName "Authentication Required"
-    AuthUserFile "/usr/local/share/zoneminder/www/password/auth"
-    Require valid-user
-```
-
-```bash
-sudo service apache2 restart
-```
-
-Now try curl `http://localhost/zm/api/host/getVersion.json`
-
-This should now **fail** with an invalid user
-
-Now try 
-```bash 
-curl http://foo:abc123@localhost/zm/api/host/getVersion.json
-```
-(replace _foo/abc123_ with the user/password you created)
-
-And it should work!
+As of `Aug 10 2015` the master ZM branch API now ties into ZM security. Which means you don't need to add a separate security layer for the APIs. The API layer will use the same credentials of ZoneMinder automatically.

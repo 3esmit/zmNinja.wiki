@@ -171,8 +171,9 @@ curl -sS https://getcomposer.org/installer | php
 Try out the API. 
 
 Open up a browser and first log into Zoneminder.
-This is important because if you are not logged in, the API will
-return "Not Authenticated"
+
+**This is important because if you are not logged in, the API will
+return "Not Authenticated"**
 
 Then, using the same browser, open a new tab and try the API
 

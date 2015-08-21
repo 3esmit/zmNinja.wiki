@@ -3,13 +3,11 @@
 ##Easy Way: Use iconnor's PPA for Ubuntu 
 
 These installation instructions are for **Ubuntu 15+**:
-
 ```
 sudo  add-apt-repository ppa:iconnor/zoneminder-master
 sudo apt-get update
 sudo apt-get mysql-server (if you don't have mysql already installed)
 sudo apt-get install zoneminder
-
 ```
 Post install configuration:
 ```
@@ -20,12 +18,24 @@ sudo service apache2 reload
 systemctl restart zoneminder
 ```
 
+##Make sure the API works
+
+1. Make sure ZM is running
+2. Open a browser, log into ZM
+3. Open another tab in the same browser and type in:
+``` 
+http://localhost/zm/api/host/getVersion.json 
+```
+You should get something like 
+```
+{
+    "version": "1.28.1",
+    "apiversion": "1.28.1.1"
+}
+```
 
 
-As of `Aug 12, 2015`, there is no package available with APIs. You need to install from source.
-The rest of the instructions assume Ubuntu 14.04. You will have to adapt to your distro.
-
-This wiki covers both how to install ZM and then set up the APIs
+##Hard Way: Compile from source
 
 ####Cmake install instructions for Zoneminder 
 #####(From Source, Ubuntu 14)
@@ -189,29 +199,3 @@ curl -sS https://getcomposer.org/installer | php
 ./composer.phar require friendsofcake/crud:~3.0
 ```
 
-
-Try out the API. 
-
-Open up a browser and first log into Zoneminder.
-
-**This is important because if you are not logged in, the API will
-return "Not Authenticated"**
-
-Then, using the same browser, open a new tab and try the API
-
-``` 
-http://localhost/zm/api/host/getVersion.json 
-```
-
-If this does not work, you will have to review what you missed above
-You should get something like 
-```bash
-{
-    "version": "1.28.1",
-    "apiversion": "1.28.1.1"
-}
-```
-
-#####Adding Security to APIs
-
-As of `Aug 10 2015` the master ZM branch API now ties into ZM security. Which means you don't need to add a separate security layer for the APIs. The API layer will use the same credentials of ZoneMinder automatically.

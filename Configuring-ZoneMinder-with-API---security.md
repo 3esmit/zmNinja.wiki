@@ -26,6 +26,7 @@ systemctl restart zoneminder
 ``` 
 http://localhost/zm/api/host/getVersion.json 
 ```
+(replace localhost with IP of your ZM server if needed)
 You should get something like 
 ```
 {

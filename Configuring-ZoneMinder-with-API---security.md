@@ -35,6 +35,7 @@ You should get something like
 }
 ```
 
+#### That's it. You are now ready for zmNinja.
 
 ##Option B: Hard Way: Compile from source
 
@@ -199,4 +200,3 @@ rm -fr Plugin/Crud/
 curl -sS https://getcomposer.org/installer | php
 ./composer.phar require friendsofcake/crud:~3.0
 ```
-

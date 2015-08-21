@@ -1,6 +1,6 @@
 #ZoneMinder installation with APIs 
 
-##Easy Way: Use iconnor's PPA for Ubuntu 
+##Option A: Easy Way: Use iconnor's PPA for Ubuntu 
 
 These installation instructions are for **Ubuntu 15+**:
 ```
@@ -36,7 +36,7 @@ You should get something like
 ```
 
 
-##Hard Way: Compile from source
+##Option B: Hard Way: Compile from source
 
 ####Cmake install instructions for Zoneminder 
 #####(From Source, Ubuntu 14)

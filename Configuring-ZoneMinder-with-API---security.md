@@ -200,3 +200,4 @@ rm -fr Plugin/Crud/
 curl -sS https://getcomposer.org/installer | php
 ./composer.phar require friendsofcake/crud:~3.0
 ```
+If you have done everything correctly and ZM is running, please follow the same instructions as in the package version for "Make sure the APIs work"

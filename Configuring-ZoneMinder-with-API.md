@@ -30,8 +30,8 @@ http://localhost/zm/api/host/getVersion.json
 You should get something like 
 ```
 {
-    "version": "1.28.1",
-    "apiversion": "1.28.1.1"
+    "version": "1.28.102",
+    "apiversion": "1.28.102.1"
 }
 ```
 

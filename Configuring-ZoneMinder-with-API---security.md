@@ -1,5 +1,27 @@
 #ZoneMinder installation with APIs 
 
+##Easy Way: Use iconnor's PPA for Ubuntu 
+
+These installation instructions are for **Ubuntu 15+**:
+
+```
+sudo  add-apt-repository ppa:iconnor/zoneminder-master
+sudo apt-get update
+sudo apt-get mysql-server (if you don't have mysql already installed)
+sudo apt-get install zoneminder
+
+```
+Post install configuration:
+```
+sudo /usr/bin/zmupdate.pl
+sudo systemctl enable zoneminder
+sudo a2enconf zoneminder
+sudo service apache2 reload
+systemctl restart zoneminder
+```
+
+
+
 As of `Aug 12, 2015`, there is no package available with APIs. You need to install from source.
 The rest of the instructions assume Ubuntu 14.04. You will have to adapt to your distro.
 

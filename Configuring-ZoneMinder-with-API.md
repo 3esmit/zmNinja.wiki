@@ -18,6 +18,28 @@ sudo service apache2 reload
 systemctl restart zoneminder
 ```
 
+(This next step will go away in a few days -as of Aug 21, this change is not part of the PPA)
+Edit /usr/share/zoneminder/www/api/app/Config/core.php
+Around line 218 you will see this:
+
+```
+       Configure::write('Session', array(
+                'defaults' => 'php'
+
+       ));
+```
+
+change it to
+```
+  Configure::write('Session', array(
+                'defaults' => 'php',
+               'cookie'=>'ZMSESSID'
+       ));
+```
+
+
+
+
 ##Make sure the API works
 
 1. Make sure ZM is running

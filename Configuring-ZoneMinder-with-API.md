@@ -11,7 +11,7 @@ sudo apt-get install zoneminder
 ```
 Post install configuration:
 ```
-sudo /usr/bin/zmupdate.pl
+sudo /usr/bin/zmupdate.pl (if you are upgrading from an older version)
 sudo systemctl enable zoneminder
 sudo a2enconf zoneminder
 sudo service apache2 reload

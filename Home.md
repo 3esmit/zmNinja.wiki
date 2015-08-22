@@ -1,6 +1,6 @@
 ## Features
 * Tested on iOS and Android
-* Montage view - slide to change live view size
+* Montage view - slide to change live view size, change order, hide/show monitors
 * Change Monitor modes/enable/disable
 * View Events footage - quick scrub and full screen view
 * Events view - per monitor or all Events (with infinite-scrolling)

@@ -1,3 +1,7 @@
+###Note before you try these instructions:
+a) Unless Zoneminder is installed and working (along with a working video feed), zmNinja will not work
+b) If you are facing problems with ZoneMinder please join irc.freenode .net #zoneminder or post in the ZoneMinder forums http://www.zoneminder.com/forums/viewforum.php?f=32 instead of emailing ZM problems to me
+
 #ZoneMinder installation with APIs 
 
 ##Option A: Easy Way: Use iconnor's PPA for Ubuntu 

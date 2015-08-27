@@ -182,6 +182,7 @@ If there is a ScriptAlias line, comment it out
 
 ```bash
 sudo service apache2 restart
+cd /
 sudo /etc/init.d/zm start
 ```
 

@@ -199,32 +199,10 @@ sudo service apache2 restart
 sudo chown -R www-data:www-data /usr/local/share/zoneminder/www
 ```
 
-This should already be done, but if not:
-Edit
-**/usr/local/share/zoneminder/www/api/.htaccess**
-AND **/usr/local/share/zoneminder/www/api/app/.htaccess**
-Add the line: `RewriteBase /zm/api` in them
-
-For example, this is what /usr/local/share/zoneminder/www/api/.htaccess would look like 
-
-```bash
-<IfModule mod_rewrite.c>
-   RewriteEngine on
-   RewriteRule ^$ app/webroot/ [L]
-   RewriteRule (.*) app/webroot/$1 [L]
-RewriteBase /zm/api
-</IfModule>
-```
 
 ```bash
 sudo service apache2 restart
 ```
 
-Next up do the following
-```
-cd /usr/local/share/zoneminder/www/api/app
-rm -fr Plugin/Crud/
-curl -sS https://getcomposer.org/installer | php
-./composer.phar require friendsofcake/crud:~3.0
-```
+
 If you have done everything correctly and ZM is running, please follow the same instructions as in the package version for "Make sure the APIs work"

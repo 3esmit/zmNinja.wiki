@@ -4,7 +4,7 @@
 
 #ZoneMinder installation with APIs 
 
-##Option A: Easy Way: Use iconnor's PPA for Ubuntu 
+##Option A for Ubuntu: Easy Way: Use iconnor's PPA for Ubuntu 
 
 These installation instructions are for **Ubuntu 15+**:
 ```
@@ -62,6 +62,13 @@ You should get something like
 ```
 
 #### That's it. You are now ready for zmNinja.
+
+##Option A for Centos or Fedora: Easy Way: Use knnnigget's zmrepo testing branch
+###:Note: The APIs will NOT work on CentOS 6 -- they require PHP 5.4 which is only available with CentOS 7.
+
+As of Sep 1 2015, knnigget has released a testing branch of zmrepo. If you are already using zmrepo,edit this file: ```/etc/yum.repos.d/zmrepo-centos-testing.repo``` and change the line ```enabled=0``` to ```enabled=1```
+Then just do a ```yum update```
+
 
 ##Option B: Hard Way: Compile from source
 

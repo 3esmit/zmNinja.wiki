@@ -149,10 +149,6 @@ replace contents with this:
 Alias /zm /usr/local/share/zoneminder/www
 ScriptAlias /cgi-bin /usr/local/libexec/zoneminder/cgi-bin
 <Directory /usr/local/share/zoneminder/www/api>
-#       AuthType Basic
-#       AuthName "Authentication Required"
-#       AuthUserFile "/usr/local/share/zoneminder/www/password/auth"
-#       Require valid-user
         Order allow,deny
         Allow from all
 </Directory>

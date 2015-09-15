@@ -19,22 +19,11 @@ Now download zmNinja
 Now add iOS and Android platforms (depending on what you are using)
 ```bash
 cd ZmNinja
-platform add ios
-platform add  android
+npm install uglify-js clean-css ng-annotate gulp
+ionic platform add iOS
+ionic platform add  android
 ```
 
-Also, if you are using android, please add crosswalk for better performance
-```bash
-ionic browser add crosswalk
-```
-
-And now run it in the Desktop first:
-```bash
-ionic serve -c 
-```
-(Note in desktop mode PTZ will not work)
-
-The app should now load up in a browser
 
 To compile a debug build for iOS:
 ```bash
@@ -54,4 +43,3 @@ This should produce an APK file. To install it on your phone over adb, you'd do 
 ```bash
 adb install -r platforms/android/build/outputs/apk/android-armv7-debug.apk
 ```
-

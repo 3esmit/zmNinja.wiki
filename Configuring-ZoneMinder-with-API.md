@@ -42,7 +42,14 @@ change it to
 ```
 
 
-
+Edit /etc/apache2/apache2.conf
+Make sure you have these lines in them  (Note AllowOverride All)
+```
+<Directory /usr/local/share>
+        AllowOverride All
+        Require all granted
+</Directory>
+```
 
 ##Make sure the API works
 

@@ -19,7 +19,7 @@ Now download zmNinja
 Now add iOS and Android platforms (depending on what you are using)
 ```bash
 cd ZmNinja
-npm install uglify-js clean-css ng-annotate gulp
+npm install uglify-js clean-css ng-annotate gulp gulp-util bower gulp-concat gulp-sass gulp-minify-css gulp-rename shelljs
 ionic platform add iOS
 ionic platform add  android
 ```

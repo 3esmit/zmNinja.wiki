@@ -68,6 +68,15 @@ You should get something like
 }
 ```
 
+If at this stage you get errors 
+```
+sudo a2enmod rewrite
+sudo service apache2 restart
+sudo chown -R www-data:www-data /usr/local/share/zoneminder/www
+```
+
+Try to check the API again as above
+
 #### That's it. You are now ready for zmNinja.
 
 ##Option A for Centos or Fedora: Easy Way: Use knnnigget's zmrepo testing branch

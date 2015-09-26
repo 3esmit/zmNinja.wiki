@@ -2,9 +2,9 @@
 * Unless Zoneminder is installed and working (along with a working video feed), zmNinja will not work
 * If you are facing problems with ZoneMinder please join irc.freenode .net #zoneminder or post in the ZoneMinder forums http://www.zoneminder.com/forums/viewforum.php?f=32 instead of emailing ZM problems to me
 
-#ZoneMinder installation with APIs using ready made packages 
+#ZoneMinder installation with APIs using ready made packages  (The Easy Way)
 
-###For Ubuntu: Easy Way: Use iconnor's PPA for Ubuntu 
+###Package method for Ubuntu: Use iconnor's PPA for Ubuntu 
 
 These installation instructions are for **Ubuntu 15+**:
 ```
@@ -79,19 +79,19 @@ Try to check the API again as above
 
 #### That's it. You are now ready for zmNinja.
 
-##Option A for Centos or Fedora: Easy Way: Use knnnigget's zmrepo testing branch
+##Package method for Centos or Fedora: Easy Way: Use knnnigget's zmrepo testing branch
 ###:Note: The APIs will NOT work on CentOS 6 -- they require PHP 5.4 which is only available with CentOS 7.
 
 As of Sep 1 2015, knnnigget has released a testing branch of zmrepo. If you are already using zmrepo, edit this file: ```/etc/yum.repos.d/zmrepo-centos-testing.repo``` and change the line ```enabled=0``` to ```enabled=1```
 Then just do a ```yum update```
 
-###For Debian
+##Package method For Debian
 There is no official package, but user bbunge describes how to set it up by copying the API directory
 See http://www.zoneminder.com/forums/viewtopic.php?f=32&t=23459&start=15
 
 
 
-##Option B: Hard Way: Compile from source
+#Compile from source (The Hard Way)
 
 ####Cmake install instructions for Zoneminder 
 #####(From Source, Ubuntu 14)

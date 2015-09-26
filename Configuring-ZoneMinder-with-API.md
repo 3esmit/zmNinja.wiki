@@ -45,7 +45,7 @@ change it to
 Edit /etc/apache2/apache2.conf
 Make sure you have these lines in them  (Note AllowOverride All)
 ```
-<Directory /usr/local/share>
+<Directory /usr/share>
         AllowOverride All
         Require all granted
 </Directory>
@@ -72,7 +72,7 @@ If at this stage you get errors
 ```
 sudo a2enmod rewrite
 sudo service apache2 restart
-sudo chown -R www-data:www-data /usr/local/share/zoneminder/www
+sudo chown -R www-data:www-data /usr/share/zoneminder/www
 ```
 
 Try to check the API again as above

@@ -1,6 +1,7 @@
 ##Note before you try these instructions:
 * Unless Zoneminder is installed and working (along with a working video feed), zmNinja will not work
 * If you are facing problems with ZoneMinder please join irc.freenode .net #zoneminder or post in the ZoneMinder forums http://www.zoneminder.com/forums/viewforum.php?f=32 instead of emailing ZM problems to me
+* If you are using SSL with Zoneminder and are using a self-signed certificate, read this: https://github.com/pliablepixels/zmNinja/blob/master/docs/SSL-Configuration.md
 
 #ZoneMinder installation with APIs using ready made packages  (The Easy Way)
 

@@ -127,14 +127,15 @@ git submodule update
 
 This will install ZM to **/usr/local/share/zoneminder/**:
 ```bash
-cmake -DZM_DB_USER=root -DZM_DB_PASS=abc123 -DZM_CGIDIR=/usr/local/libexec/zoneminder/cgi-bin .
+cmake  .
 make
 sudo make install
 ```
 
 ```bash
 sudo ./zmlinkcontent.sh
-mysql -uroot -pabc123 <db/zm_create.sql 
+mysql -uroot -p<root password you created when configuring mysql> -e "grant select,insert,update,delete on zm.* to 'zmuser'@localhost identified by 'zmpass';"
+mysql -uroot -p<root password you created when configuring mysql> <db/zm_create.sql 
 sudo cp scripts/zm /etc/init.d/
 ```
 

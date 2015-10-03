@@ -16,6 +16,8 @@ sudo apt-get install zoneminder
 ```
 
 **Step 3**: Configure the Database
+
+If you used a different root DB password in step 1, please replace ```abc123``` below with that password
 ```
 sudo mysql -uroot -pabc123 < /usr/share/zoneminder/db/zm_create.sql
 mysql -uroot -pabc123 -e "grant select,insert,update,delete on zm.* to 'zmuser'@localhost identified by 'zmpass';"
@@ -31,11 +33,15 @@ sudo /usr/bin/zmupdate.pl
 sudo systemctl enable zoneminder
 sudo a2enconf zoneminder
 sudo a2enmod cgi
-sudo a2enmod rewrite
 sudo chown -R www-data:www-data /usr/share/zoneminder/
 ```
 
-This is probably a bug with iconnor's PPA as of Oct 3. After installing, ``zm.conf`` does not have the right read permissions:
+We need this for API routing to work:
+```
+sudo a2enmod rewrite
+```
+
+This is probably a bug with iconnor's PPA as of Oct 3, 2015 with package 1.28.107. After installing, ``zm.conf`` does not have the right read permissions, so we need to fix that. This may go away in future PPA releases:
 ```
 sudo chown www-data:www-data /etc/zm/zm.conf 
 ```

@@ -1,3 +1,5 @@
+zmNinja uses ZoneMinder APIs. You need to upgrade your ZM to an API version. Instructions for installation are provided below:
+
 ##Note before you try these instructions:
 * Unless Zoneminder is installed and working (along with a working video feed), zmNinja will not work
 * If you are facing problems with ZoneMinder please join irc.freenode .net #zoneminder or post in the ZoneMinder forums http://www.zoneminder.com/forums/viewforum.php?f=32 instead of emailing ZM problems to me

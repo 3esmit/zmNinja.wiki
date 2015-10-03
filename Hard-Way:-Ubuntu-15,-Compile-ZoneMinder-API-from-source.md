@@ -66,8 +66,8 @@ sudo service apache2 reload
 ```
 **Step 10:** Edit /etc/apache2/conf-available/zoneminder.conf and change all occurrences of:
 
-a) **/usr/lib/zoneminder/cgi-bin** to **/usr/local/libexec/zoneminder/cgi-bin**
-b) **/usr/share/zoneminder** to **/usr/local/share/zoneminder**
+* **/usr/lib/zoneminder/cgi-bin** to **/usr/local/libexec/zoneminder/cgi-bin**
+* **/usr/share/zoneminder** to **/usr/local/share/zoneminder**
 
 After editing your /etc/apache2/conf-available/zoneminder.conf should look like:
 

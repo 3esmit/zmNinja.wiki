@@ -1,10 +1,5 @@
 zmNinja uses ZoneMinder APIs. You need to upgrade your ZM to an API version. Instructions for installation are provided below:
 
-###Note before you try these instructions:
-* Unless Zoneminder is installed and working (along with a working video feed), zmNinja will not work
-* If you are facing problems with ZoneMinder please join irc.freenode .net #zoneminder or post in the ZoneMinder forums http://www.zoneminder.com/forums/viewforum.php?f=32 instead of emailing ZM problems to me
-* If you are using SSL with Zoneminder and are using a self-signed certificate, read this: https://github.com/pliablepixels/zmNinja/blob/master/docs/SSL-Configuration.md
-
 ###For Ubuntu 15.x (Ubuntu systems with systemd)
 * [Easy Way: Install from Package] (https://github.com/pliablepixels/zmNinja/wiki/Easy-Way:-Ubuntu-15,-Install-ZoneMinder-API-from-Package) 
 * [Slightly Harder Way: Compile from Source] (https://github.com/pliablepixels/zmNinja/wiki/Hard-Way:-Ubuntu-15,-Compile-ZoneMinder-API-from-source)
@@ -17,3 +12,8 @@ Then just do a ```yum update```
 ###For Debian
 There is no official package, but user bbunge describes how to set it up by copying the API directory
 See http://www.zoneminder.com/forums/viewtopic.php?f=32&t=23459&start=15
+
+###Note before you send me an email that zmNinja is not working:
+* Unless Zoneminder is installed and working (along with a working video feed), zmNinja will not work
+* If you are facing problems with ZoneMinder please join irc.freenode .net #zoneminder or post in the ZoneMinder forums http://www.zoneminder.com/forums/viewforum.php?f=32 instead of emailing ZM problems to me
+* If you are using SSL with Zoneminder and are using a self-signed certificate, read this: https://github.com/pliablepixels/zmNinja/blob/master/docs/SSL-Configuration.md

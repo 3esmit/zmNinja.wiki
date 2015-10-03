@@ -109,8 +109,8 @@ sudo service apache2 reload
 
 ####Making sure ZM and APIs work:
 
-open up a browser and go to ``http://localhost/zm`` - should bring up ZM
-open up a tab in the same browser and go to ``http://localhost/zm/api/host/getVersion.json``
+1. open up a browser and go to ``http://localhost/zm`` - should bring up ZM
+2. open up a tab in the same browser and go to ``http://localhost/zm/api/host/getVersion.json``
 
 If it responds with something like:
 ```

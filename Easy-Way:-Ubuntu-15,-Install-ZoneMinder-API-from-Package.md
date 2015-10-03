@@ -1,3 +1,5 @@
+[<Back to main tutorial](https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API)
+
 **Step 1**: Make sure we add the correct packages
 ```
 sudo  add-apt-repository ppa:iconnor/zoneminder-master

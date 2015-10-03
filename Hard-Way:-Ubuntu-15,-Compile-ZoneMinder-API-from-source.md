@@ -107,8 +107,10 @@ Edit  /etc/apache2/apache2.conf and add this:
         Require all granted
 </Directory>
 ```
-**Step 13:** sudo service apache2 reload
-
+Restart apache
+```
+sudo service apache2 reload
+```
 ### You are done. Lets proceed to make sure everything works:
 
 ####Making sure ZM and APIs work:

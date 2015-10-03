@@ -49,7 +49,8 @@ mysql -uroot -pabc123 <db/zm_create.sql
 ```
 sudo cp distros/ubuntu1504_cmake/zoneminder.service /lib/systemd/system
 ```
-edit /lib/systemd/system/zoneminder.service file to rename /usr/bin/zmpkg to /usr/local/bin/zmpkg everywhere 
+edit **/lib/systemd/system/zoneminder.service** file
+* rename **/usr/bin/zmpkg** to **/usr/local/bin/zmpkg** everywhere 
 (The above step is needed because when you compile from source, it installs to /usr/local/instead of /usr/)
 
 **Step 8:** Now lets make sure systemd recognizes this file

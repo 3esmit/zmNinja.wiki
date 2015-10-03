@@ -1,5 +1,7 @@
 [<Back to main tutorial](https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API)
 
+**These instructions are for a brand new ubuntu 15.04 system which does not have ZM installed.**
+
 **Step 1:** Install ZoneMinder
 ```
 sudo  add-apt-repository ppa:iconnor/zoneminder-master

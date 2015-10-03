@@ -93,4 +93,4 @@ See http://www.zoneminder.com/forums/viewtopic.php?f=32&t=23459&start=15
 
 
 #Compile from source (The Hard Way)
-https://github.com/pliablepixels/zmNinja/wiki/Hard-Way:-Ubuntu-15,-Compile-ZoneMinder-API-from-source
+[Ubuntu 15, ZoneMinder+API compile from source] (https://github.com/pliablepixels/zmNinja/wiki/Hard-Way:-Ubuntu-15,-Compile-ZoneMinder-API-from-source)

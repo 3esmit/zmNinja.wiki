@@ -9,6 +9,7 @@ Note: **The APIs will NOT work on CentOS 6** -- they require PHP 5.4 which is on
 * As of Sep 1 2015, knnnigget has released a testing branch of zmrepo. If you are already using zmrepo, edit this file: ```/etc/yum.repos.d/zmrepo-centos-testing.repo``` and change the line ```enabled=0``` to ```enabled=1```
 Then just do a ```yum update```
 * If you are not using zmrepo set it up here: http://zmrepo.zoneminder.com
+
 ###For Debian
 There is no official package, but user bbunge describes how to set it up by copying the API directory
 See http://www.zoneminder.com/forums/viewtopic.php?f=32&t=23459&start=15

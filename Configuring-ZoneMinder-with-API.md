@@ -8,7 +8,7 @@ zmNinja uses ZoneMinder APIs. You need to upgrade your ZM to an API version. Ins
 Note: **The APIs will NOT work on CentOS 6** -- they require PHP 5.4 which is only available with CentOS 7.
 * As of Sep 1 2015, knnnigget has released a testing branch of zmrepo. If you are already using zmrepo, edit this file: ```/etc/yum.repos.d/zmrepo-centos-testing.repo``` and change the line ```enabled=0``` to ```enabled=1```
 Then just do a ```yum update```
-* If you are not using zmrepo, visit [zmrepo](http://zmrepo.zoneminder.com) to set it up.
+* If you are not using zmrepo, visit [zmrepo](http://zmrepo.zoneminder.com) to set it up. All you really have to do is select your distribution at the bottom of the page and it will show you instructions on what to do. Follow them, get ZoneMinder installed and follow the instructions in the bullet point above to enable the testing repo and upgrade to the API version
 
 ###For Debian
 * There is no official package, but user bbunge describes how to set it up by copying the API directory

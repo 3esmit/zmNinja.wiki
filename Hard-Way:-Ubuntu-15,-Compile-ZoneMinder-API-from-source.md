@@ -40,7 +40,9 @@ mysql -uroot -pabc123 -e "grant select,insert,update,delete on zm.* to 'zmuser'@
 ```
 
 **Step 6:** Now lets create the DB & its tables that ZM needs
+```
 mysql -uroot -pabc123 <db/zm_create.sql 
+```
 (This assumes your root password is abc123. Please change it if its something else)
 
 **Step 7:** Now we need to make sure Ubuntu 15 is able to start/stop zoneminder via systemd:

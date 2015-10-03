@@ -1,3 +1,5 @@
+[<Back to main tutorial](https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API)
+
 (Well, its really not hard. 13 steps and if you follow it exactly, you won't have problems)
 
 ### These instructions are for a brand new ubuntu **15.04** system which does not have ZM installed.

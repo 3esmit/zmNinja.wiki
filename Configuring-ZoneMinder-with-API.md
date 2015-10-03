@@ -15,7 +15,7 @@ Then just do a ```yum update```
 
 ###For Debian
 * There is no official package, but user bbunge describes how to set it up by copying the API directory
-See [here] (http://www.zoneminder.com/forums/viewtopic.php?f=32&t=23459&start=15)
+See [here] (http://www.zoneminder.com/forums/viewtopic.php?p=89462#p89462)
 
 ###Note before you send me an email that zmNinja is not working:
 * Unless Zoneminder is installed and working (along with a working video feed), zmNinja will not work

@@ -36,7 +36,7 @@ This is probably a bug with iconnor's PPA as of Oct 3. After installing, ``zm.co
 sudo chown www-data:www-data /etc/zm/zm.conf 
 ```
 
-**Step 5 **: Restart services
+**Step 5**: Restart services
 ```
 sudo service apache2 reload
 sudo systemctl restart zoneminder

@@ -41,3 +41,29 @@ sudo chown www-data:www-data /etc/zm/zm.conf
 sudo service apache2 reload
 sudo systemctl restart zoneminder
 ```
+
+### You are done. Lets proceed to make sure everything works:
+
+####Making sure ZM and APIs work:
+
+1. open up a browser and go to ``http://localhost/zm`` - should bring up ZM
+2. (OPTIONAL - just for peace of mind) open up a tab and go to ``http://localhost/zm/api`` - should bring up a screen showing CakePHP version with some green color boxes. Green is good. If you see red, or you don't see green, there may be a problem (should not happen). Ignore any warnings in yellow saying "DebugKit" not installed. You don't need it
+3. open up a tab in the same browser and go to ``http://localhost/zm/api/host/getVersion.json``
+
+If it responds with something like:
+```
+{
+    "version": "1.28.107",
+    "apiversion": "1.28.107.1"
+}
+```
+**Then your APIs are working**
+
+###Make sure ZM and APIs work with security:
+1. Enable OPT_AUTH in ZM
+2. Log out of ZM in browser
+3. Open a NEW tab in the SAME BROWSER (important) and go to ``http://localhost/zm/api/host/getVersion.json`` - should give you "Unauthorized" along with a lot more of text
+4. Go to another tab in the SAME BROWSER (important) and log into ZM
+5. Repeat step 3 and it should give you the ZM and API version
+
+**Congrats** you now have ZM working with APIs and with security. The APIs tie into ZM security -- if you are not logged into ZM, the APIs won't work (hence the need to try it from the same browser instance)

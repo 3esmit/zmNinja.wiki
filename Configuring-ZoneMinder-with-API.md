@@ -11,8 +11,8 @@ Then just do a ```yum update```
 * If you are not using zmrepo, visit [zmrepo](http://zmrepo.zoneminder.com) to set it up.
 
 ###For Debian
-There is no official package, but user bbunge describes how to set it up by copying the API directory
-See http://www.zoneminder.com/forums/viewtopic.php?f=32&t=23459&start=15
+* There is no official package, but user bbunge describes how to set it up by copying the API directory
+See [here] (http://www.zoneminder.com/forums/viewtopic.php?f=32&t=23459&start=15)
 
 ###Note before you send me an email that zmNinja is not working:
 * Unless Zoneminder is installed and working (along with a working video feed), zmNinja will not work

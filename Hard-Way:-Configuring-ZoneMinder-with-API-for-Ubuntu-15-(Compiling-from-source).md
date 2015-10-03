@@ -122,10 +122,10 @@ If it responds with something like:
 **Then your APIs are working**
 
 ###Make sure ZM and APIs work with security:
-* Enable OPT_AUTH in ZM
-* Log out of ZM in browser
-* Open a NEW tab in the SAME BROWSER (important) and go to http://localhost/zm/api/host/getVersion.json - should give you "Unauthorized" along with a lot more of text
-* Go to another tab in the SAME BROWSER (important) and log into ZM
-* Repeat step c) and it should give you the ZM and API version
+1. Enable OPT_AUTH in ZM
+2. Log out of ZM in browser
+3. Open a NEW tab in the SAME BROWSER (important) and go to ``http://localhost/zm/api/host/getVersion.json`` - should give you "Unauthorized" along with a lot more of text
+4. Go to another tab in the SAME BROWSER (important) and log into ZM
+5. Repeat step 3 and it should give you the ZM and API version
 
 **Congrats** you now have ZM working with APIs and with security. The APIs tie into ZM security -- if you are not logged into ZM, the APIs won't work (hence the need to try it from the same browser instance)

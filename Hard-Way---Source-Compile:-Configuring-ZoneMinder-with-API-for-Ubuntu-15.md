@@ -1,19 +1,19 @@
 ### These instructions are for a brand new ubuntu 15.04 system which does not have ZM installed.
 If you already have ZM installed you will already have mysql server and other dependencies installed
 
-First make sure you have the needed tools
+**Step 1:** First make sure you have the needed tools
 ```
 sudo apt-get update
 sudo apt-get install cmake git
 ```
 
-Next up make sure you have all the dependencies
+**Step 2:** Next up make sure you have all the dependencies
 ```
 sudo apt-get install apache2 mysql-server php5 php5-mysql build-essential libmysqlclient-dev libssl-dev libbz2-dev libpcre3-dev libdbi-perl libarchive-zip-perl libdate-manip-perl libdevice-serialport-perl libmime-perl libpcre3 libwww-perl libdbd-mysql-perl libsys-mmap-perl yasm automake autoconf libjpeg8-dev libjpeg8 apache2-mpm-prefork libapache2-mod-php5 php5-cli libphp-serialization-perl libgnutls-dev libjpeg8-dev libavcodec-dev libavformat-dev libswscale-dev libavutil-dev libv4l-dev libtool ffmpeg libnetpbm10-dev libavdevice-dev libmime-lite-perl dh-autoreconf dpatch policykit-1 libpolkit-gobject-1-dev  libextutils-pkgconfig-perl libcurl3 libvlc-dev libcurl4-openssl-dev  curl php5-gd
 ```
 **The rest of the tutorial will assume you put abc123 for mysql root user when asked** (you are asked for the mysql root password when installing mysql server). 
 
-Download ZoneMinder source code and compile+install:
+**Step 3:** Download ZoneMinder source code and compile+install:
 ```
 git clone https://github.com/ZoneMinder/ZoneMinder.git
 cd ZoneMinder/
@@ -24,35 +24,35 @@ make
 sudo make install
 ```
 
-Now make sure your symlinks to events and images are set correctly:
+**Step 4:** Now make sure your symlinks to events and images are set correctly:
 ```
 sudo ./zmlinkcontent.sh
 ```
 
-Now lets make sure ZM has DB permissions to write to the DB:
+**Step 5:** Now lets make sure ZM has DB permissions to write to the DB:
 (This assumes your root password is abc123. Please change it if its something else)
 ```
 mysql -uroot -pabc123 -e "grant select,insert,update,delete on zm.* to 'zmuser'@localhost identified by 'zmpass';"
 ```
 
-Now lets create the DB & its tables that ZM needs
+**Step 6:** Now lets create the DB & its tables that ZM needs
 mysql -uroot -pabc123 <db/zm_create.sql 
 (This assumes your root password is abc123. Please change it if its something else)
 
-Now we need to make sure Ubuntu 15 is able to start/stop zoneminder via systemd:
+**Step 7:** Now we need to make sure Ubuntu 15 is able to start/stop zoneminder via systemd:
 ```
 sudo cp distros/ubuntu1504_cmake/zoneminder.service /lib/systemd/system
 ```
 edit /lib/systemd/system/zoneminder.service file to rename /usr/bin/zmpkg to /usr/local/bin/zmpkg everywhere 
 (The above step is needed because when you compile from source, it installs to /usr/local/instead of /usr/)
 
-Now lets make sure systemd recognizes this file
+**Step 8:** Now lets make sure systemd recognizes this file
 ```
 sudo systemctl daemon-reload
 sudo systemctl enable zoneminder.service
 ```
 
-Now lets work on Zoneminder's apache configuration:
+**Step 9:** Now lets work on Zoneminder's apache configuration:
 ```
 sudo cp distros/ubuntu1504_cmake/conf/apache2/zoneminder.conf /etc/apache2/conf-available/
 sudo a2enconf zoneminder
@@ -60,7 +60,7 @@ sudo a2enmod cgi
 sudo a2enmod rewrite 
 sudo service apache2 reload
 ```
-Edit /etc/apache2/conf-available/zoneminder.conf and change all occurrences of:
+**Step 10:** Edit /etc/apache2/conf-available/zoneminder.conf and change all occurrences of:
 
 a) **/usr/lib/zoneminder/cgi-bin** to **/usr/local/libexec/zoneminder/cgi-bin**
 b) **/usr/share/zoneminder** to **/usr/local/share/zoneminder**
@@ -89,12 +89,12 @@ Alias /zm /usr/local/share/zoneminder/www
 </Directory>
 ```
 
-Now lets make sure ZM can read/write to the zoneminder directory:
+**Step 11:** Now lets make sure ZM can read/write to the zoneminder directory:
 ```
  sudo chown -R www-data:www-data /usr/local/share/zoneminder/
 ```
 
-Finally, lets make a config change to apache (needed for htaccess overrides to work for APIs)
+**Step 12:** Finally, lets make a config change to apache (needed for htaccess overrides to work for APIs)
 Edit  /etc/apache2/apache2.conf and add this:
 
 ```
@@ -103,7 +103,7 @@ Edit  /etc/apache2/apache2.conf and add this:
         Require all granted
 </Directory>
 ```
-sudo service apache2 reload
+**Step 13:** sudo service apache2 reload
 
 ### You are done. Lets proceed to make sure everything works:
 

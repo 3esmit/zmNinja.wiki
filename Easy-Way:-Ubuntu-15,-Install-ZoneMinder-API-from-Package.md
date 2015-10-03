@@ -6,7 +6,10 @@
 ```
 sudo  add-apt-repository ppa:iconnor/zoneminder-master
 sudo apt-get update
-sudo apt-get install mysql-server (if you don't have mysql already installed)
+```
+if you don't have mysql already installed:
+```
+sudo apt-get install mysql-server 
 ```
 The rest of the tutorial will assume you put **abc123** for mysql root user when asked (you are asked for the mysql root password when installing mysql server).
 

@@ -1,4 +1,6 @@
-### These instructions are for a brand new ubuntu 15.04 system which does not have ZM installed.
+(Well, its really not hard. 13 steps and if you follow it exactly, you won't have problems)
+
+### These instructions are for a brand new ubuntu **15.04** system which does not have ZM installed.
 If you already have ZM installed you will already have mysql server and other dependencies installed
 
 **Step 1:** First make sure you have the needed tools

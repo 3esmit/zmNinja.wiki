@@ -92,7 +92,7 @@ Then just do a ```yum update```
 There is no official package, but user bbunge describes how to set it up by copying the API directory
 See http://www.zoneminder.com/forums/viewtopic.php?f=32&t=23459&start=15
 
+##For Ubuntu
+### [Easy Way: Install from Package] (https://github.com/pliablepixels/zmNinja/wiki/Easy-Way:-Ubuntu-15,-Install-ZoneMinder-API-from-Package) 
+### [Slightly Harder Way: Compile from Source] (https://github.com/pliablepixels/zmNinja/wiki/Hard-Way:-Ubuntu-15,-Compile-ZoneMinder-API-from-source)
 
-
-#Compile from source (The Hard Way)
-[Ubuntu 15, ZoneMinder+API compile from source] (https://github.com/pliablepixels/zmNinja/wiki/Hard-Way:-Ubuntu-15,-Compile-ZoneMinder-API-from-source)

@@ -16,5 +16,5 @@ See [here] (http://www.zoneminder.com/forums/viewtopic.php?f=32&t=23459&start=15
 
 ###Note before you send me an email that zmNinja is not working:
 * Unless Zoneminder is installed and working (along with a working video feed), zmNinja will not work
-* If you are facing problems with ZoneMinder please join irc.freenode .net #zoneminder or post in the ZoneMinder forums [here](http://www.zoneminder.com/forums/viewforum.php?f=32) instead of emailing ZM problems to me
+* If you are facing problems with ZoneMinder please join [irc.freenode.net][http://webchat.freenode.net/] and join the channel: #zoneminder or post in the ZoneMinder forums [here](http://www.zoneminder.com/forums/viewforum.php?f=32) instead of emailing ZM problems to me
 * If you are using SSL with Zoneminder and are using a self-signed certificate, zmNinja **won't work unless you import the certificate into your phone** read [this](https://github.com/pliablepixels/zmNinja/blob/master/docs/SSL-Configuration.md)

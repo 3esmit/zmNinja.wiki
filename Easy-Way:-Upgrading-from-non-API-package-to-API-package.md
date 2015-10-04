@@ -4,7 +4,9 @@ If you already have a package installed which does not support APIS (1.28.1/2 an
 
 **Note**: We assume ZM is working well in your existing package
 
+```
 sudo systemctl stop zoneminder.service
+```
 
 **Step 1:** Switch to master branch of iconnor's PPAs (that is where the APIs are)
 ```

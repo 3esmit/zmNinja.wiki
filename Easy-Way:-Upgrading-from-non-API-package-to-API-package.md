@@ -52,7 +52,7 @@ sudo systemctl start zoneminder
 
 **Step 8:** Correct your cgi-bin path
 
-New versions of the ubuntu package after 1.28 use a different CGI path
+New versions of the ubuntu package after 1.28 use a different CGI path.
 Load up your ZM web console in a browser
 
 Make sure 

@@ -2,6 +2,7 @@ zmNinja uses ZoneMinder APIs. You need to upgrade your ZM to an API version. Ins
 
 ###For Ubuntu 15.x (Ubuntu systems with systemd)
 * [Easy Way: Install from Package] (https://github.com/pliablepixels/zmNinja/wiki/Easy-Way:-Ubuntu-15,-Install-ZoneMinder-API-from-Package) 
+* [Easy Way: Upgrade from an old package that does not support APIs](https://github.com/pliablepixels/zmNinja/wiki/Easy-Way:-Upgrading-from-non-API-package-to-API-package)
 * [Slightly Harder Way: Compile from Source] (https://github.com/pliablepixels/zmNinja/wiki/Hard-Way:-Ubuntu-15,-Compile-ZoneMinder-API-from-source)
 
 ###For Ubuntu 14.x (Ubuntu systems with systemV)

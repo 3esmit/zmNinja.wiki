@@ -39,15 +39,15 @@ sudo a2enconf zoneminder
 ```
 
 **Step 6:** Fix permissions
-``
+```
 sudo chown -R www-data:www-data /usr/share/zoneminder/
-``
+```
 
 **Step 7:** Restart services 
-``
+```
 sudo service apache2 reload
 sudo systemctl start zoneminder
-``
+```
 
 
 **Step 8:** Correct your cgi-bin path

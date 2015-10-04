@@ -1,3 +1,5 @@
+[<Back to main tutorial](https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API)
+
 If you already have a package installed which does not support APIS (1.28.1/2 and below), then follow these instructions:
 
 **Note**: We assume ZM is working well in your existing package

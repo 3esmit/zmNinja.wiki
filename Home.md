@@ -1,5 +1,7 @@
 ## Features
 * Tested on iOS and Android
+* Web sockets based Push Event Notification (will tie into GCM/APNS later)
+* Dynamic timeline view - pinch/zoom/scroll to see convenient timeline of alarms
 * Montage view - slide to change live view size, change order, hide/show monitors
 * Change Monitor modes/enable/disable
 * View Events footage - quick scrub and full screen view

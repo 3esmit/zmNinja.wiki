@@ -40,6 +40,9 @@ To compile a debug build for Android:
 ```bash
 ionic build android
 ```
+
+Note: If you are running Android <4.4 you MUST use cross-walk as your browser in the project. Android packaged a low performance web view that was rectified starting 4.4,so for prior versions, make sure you do ``ionic browser add crosswalk``
+
 If this complains of missing SDKs, you need to install the SDK version it requests
 This should produce an APK file. To install it on your phone over adb, you'd do something like
 ```bash

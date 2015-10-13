@@ -2,6 +2,8 @@
 
 This wiki page is for folks who know what it takes to install Android and iOS SDKs. If you plan to build for iOS you need to have xCode installed along with its cli tools (and a mac). For Android, you need the SDKs installed.
 
+Note that zmNinja won't run on the desktop - it uses various plugins that are only available on devices.
+
 Assuming you have a development environment set up, you need the following for zmNinja:
 
 Step 1: Install NodeJS from `https://nodejs.org/download/`

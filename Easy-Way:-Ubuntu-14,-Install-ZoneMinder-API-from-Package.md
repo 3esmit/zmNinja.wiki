@@ -36,6 +36,11 @@ sudo chown www-data:www-data /etc/zm/zm.conf
 
 ```
 
+We also need to install php5-gd (as of 1.28.107, this is not installed)
+```
+sudo apt-get install php5-gd
+```
+
 restart:
 ```
 sudo service apache2 restart

@@ -49,6 +49,11 @@ This is probably a bug with iconnor's PPA as of Oct 3, 2015 with package 1.28.10
 sudo chown www-data:www-data /etc/zm/zm.conf 
 ```
 
+We also need to install php5-gd (as of 1.28.107, this is not installed)
+```
+sudo apt-get install php5-gd
+```
+
 **Step 5**: Restart services
 ```
 sudo service apache2 reload

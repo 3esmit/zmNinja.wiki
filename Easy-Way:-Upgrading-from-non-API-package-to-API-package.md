@@ -43,6 +43,11 @@ sudo a2enconf zoneminder
 sudo chown -R www-data:www-data /usr/share/zoneminder/
 ```
 
+We also need to install php5-gd (as of 1.28.107, this is not installed)
+```
+sudo apt-get install php5-gd
+```
+
 **Step 7:** Restart services 
 ```
 sudo service apache2 reload

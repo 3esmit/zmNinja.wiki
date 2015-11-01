@@ -85,7 +85,8 @@ ionic serve --lab
 ```
 This will open a browser with zmNinja and two windows - one with a mock of iOS and one with Android. Fill in your auth credentials and hit save. Then exit.
 
-**Step 3:** Subsequent runs
+**Step 3:** subsequent runs
+
 Simply do a (while inside the zmNinja root directory)
 
 ```bash

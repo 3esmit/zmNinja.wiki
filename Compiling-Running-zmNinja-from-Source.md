@@ -92,6 +92,6 @@ Simply do a (while inside the zmNinja root directory)
 ionic serve 
 -or-
 ionic serve -c # to display console logs in the terminal - recommended to debug and figure out what's going wrong
-``
+```
 
-And enjoy.
+Enjoy.

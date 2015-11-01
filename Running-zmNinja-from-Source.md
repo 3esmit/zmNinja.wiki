@@ -1,5 +1,3 @@
-#Compiling zmNinja from Source
-
 ## 1. Common steps - Desktop/Android/iOS
 
 **Step 1:** install node.js

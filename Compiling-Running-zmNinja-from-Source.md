@@ -88,9 +88,10 @@ This will open a browser with zmNinja and two windows - one with a mock of iOS a
 **Step 3:** Subsequent runs
 Simply do a (while inside the zmNinja root directory)
 
-``bash
-ionic serve
+```bash
+ionic serve 
+-or-
+ionic serve -c # to display console logs in the terminal - recommended to debug and figure out what's going wrong
 ``
 
 And enjoy.
-

@@ -25,7 +25,7 @@ git clone https://github.com/pliablepixels/zmNinja.git
 ```
 
 **Step 4:** configure zmNinja and get all required plugins
-```
+```bash
 cd zmNinja
 sudo npm install
 sudo npm install -g gulp
@@ -60,10 +60,12 @@ adb install -r platforms/android/build/outputs/apk/android-armv7-debug.apk
 zmNinja can also run inside your browser as a desktop app. 
 
 **Step 1**: Set up the proxy redirect
+
 ```
 cp ionic.project.sample ionic.project
 ```
 Now edit ionic.project and the in the line that says
+
 ```
 "proxyUrl": "http://server/zm",
 ```
@@ -73,6 +75,7 @@ What we are doing here is telling ionic to proxy requests to ZM via a proxy serv
 
 **Step 2:** First run
 For some odd reason, the app does not start unless you set up the initial config this way
+
 ```
 ionic serve --lab
 ```
@@ -80,6 +83,7 @@ This will open a browser with zmNinja and two windows - one with a mock of iOS a
 
 **Step 3:** Subsequent runs
 Simply do a (while inside the zmNinja root directory)
+
 ``
 ionic serve
 ``

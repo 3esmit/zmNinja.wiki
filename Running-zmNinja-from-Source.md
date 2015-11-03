@@ -75,15 +75,7 @@ replace ``server`` with your ZM hostname or IP. Note that if you are using SSL i
 
 What we are doing here is telling ionic to proxy requests to ZM via a proxy server - this is needed so that SSL as well as API authentication works. Plus this is needed to avoid CORS problems in desktops
 
-**Step 2:** First run
-For some odd reason, the app does not start unless you set up the initial config this way
-
-```bash
-ionic serve --lab
-```
-This will open a browser with zmNinja and two windows - one with a mock of iOS and one with Android. Fill in your auth credentials and hit save. Then exit.
-
-**Step 3:** subsequent runs
+**Step 2:** Run with it!
 
 Simply do a (while inside the zmNinja root directory)
 

@@ -1,6 +1,6 @@
 ## 1. Common steps - Desktop/Android/iOS
 
-** NOTE ** If you want to run it on your desktop, you can directly download desktop binaries [here](https://github.com/pliablepixels/zmNinja#desktop-platforms) and if you want it for Android/iOS I have prebuilt beta apps as well there too - just contact me. This is only for those who _want_ to run from source.
+**NOTE** If you want to run it on your desktop, you can directly download desktop binaries [here](https://github.com/pliablepixels/zmNinja#desktop-platforms) and if you want it for Android/iOS I have prebuilt beta apps as well there too - just contact me. This is only for those who _want_ to run from source.
 
 **Step 1:** install node.js
 

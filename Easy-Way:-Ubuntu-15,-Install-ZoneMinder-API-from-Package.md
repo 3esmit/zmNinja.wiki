@@ -60,7 +60,7 @@ sudo service apache2 reload
 sudo systemctl restart zoneminder
 ```
 
-**Step 6**: Make sure the APIs can connect to ZM DB (ONLY APPLIES IF YOU CHANGED DB PASSWORD)
+**Step 6**: If you have changed your DB login/password
 
 If you changed the  DB password **after** installing ZM, the APIs will not be able to connect to the DB.
 

@@ -36,6 +36,28 @@ sudo chown www-data:www-data /etc/zm/zm.conf
 
 ```
 
+
+**Step 5**: If you have changed your DB login/password
+
+If you changed the  DB password **after** installing ZM, the APIs will not be able to connect to the DB.
+
+If you have, go to zoneminder/www/api/app/Config & Edit ``database.php``
+
+There is a class there called ``DATABASE_CONFIG`` - change the ``$default`` array to reflect your new details. Example:
+
+```
+public $default = array(
+                'datasource' => 'Database/Mysql',
+                'persistent' => false,
+                'host' => 'localhost',
+                'login' => 'mynewDBusername',
+                'password' => 'mynewDBpassword'
+                'database' => 'zm',
+                'prefix' => '',
+                //'encoding' => 'utf8',`
+        );
+```
+
 We also need to install php5-gd (as of 1.28.107, this is not installed)
 ```
 sudo apt-get install php5-gd

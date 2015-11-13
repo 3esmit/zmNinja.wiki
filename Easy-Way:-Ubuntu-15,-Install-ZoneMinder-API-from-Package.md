@@ -61,14 +61,15 @@ sudo systemctl restart zoneminder
 ```
 
 **Step 6**: Make sure the APIs can connect to ZM DB (ONLY APPLIES IF YOU CHANGED DB PASSWORD)
+
 If you changed the  DB password **after** installing ZM, the APIs will not be able to connect to the DB.
 
-If you have:
-Go to zoneminder/www/api/app/Config & Edit ``database.php``
+If you have, go to zoneminder/www/api/app/Config & Edit ``database.php``
 
 There is a class there called ``DATABASE_CONFIG`` - change the ``$default`` array to reflect your new details. Example:
 
-`public $default = array(`
+``
+public $default = array(`
                 `'datasource' => 'Database/Mysql',`
                 `'persistent' => false,`
                 `'host' => 'localhost',`
@@ -77,7 +78,8 @@ There is a class there called ``DATABASE_CONFIG`` - change the ``$default`` arra
                 `'database' => 'zm',`
                 `'prefix' => '',`
                 `//'encoding' => 'utf8',`
-        `);`
+        `);
+``
 
 ### You are done. Lets proceed to make sure everything works:
 

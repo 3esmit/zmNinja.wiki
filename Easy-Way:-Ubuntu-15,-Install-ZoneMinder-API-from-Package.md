@@ -68,18 +68,18 @@ If you have, go to zoneminder/www/api/app/Config & Edit ``database.php``
 
 There is a class there called ``DATABASE_CONFIG`` - change the ``$default`` array to reflect your new details. Example:
 
-``
-public $default = array(`
-                `'datasource' => 'Database/Mysql',`
-                `'persistent' => false,`
-                `'host' => 'localhost',`
-                `'login' => 'mynewDBusername',`
-                `'password' => 'mynewDBpassword',`
-                `'database' => 'zm',`
-                `'prefix' => '',`
-                `//'encoding' => 'utf8',`
+```
+public $default = array(
+                'datasource' => 'Database/Mysql',
+                'persistent' => false,
+                'host' => 'localhost',
+                'login' => 'mynewDBusername',
+                'password' => 'mynewDBpassword'
+                'database' => 'zm',
+                'prefix' => '',
+                //'encoding' => 'utf8',`
         `);
-``
+```
 
 ### You are done. Lets proceed to make sure everything works:
 

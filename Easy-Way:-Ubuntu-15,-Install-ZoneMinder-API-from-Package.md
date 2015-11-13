@@ -78,7 +78,7 @@ public $default = array(
                 'database' => 'zm',
                 'prefix' => '',
                 //'encoding' => 'utf8',`
-        `);
+        );
 ```
 
 ### You are done. Lets proceed to make sure everything works:

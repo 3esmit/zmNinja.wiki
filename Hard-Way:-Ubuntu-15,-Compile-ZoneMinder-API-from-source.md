@@ -36,7 +36,7 @@ sudo ./zmlinkcontent.sh
 **Step 5:** Now lets make sure ZM has DB permissions to write to the DB:
 (This assumes your root password is abc123. Please change it if its something else)
 ```
-mysql -uroot -pabc123 -e "grant select,insert,update,delete on zm.* to 'zmuser'@localhost identified by 'zmpass';"
+mysql -uroot -pabc123 -e "grant select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
 ```
 
 **Step 6:** Now lets create the DB & its tables that ZM needs

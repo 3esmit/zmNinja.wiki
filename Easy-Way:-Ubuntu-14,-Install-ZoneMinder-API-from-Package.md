@@ -14,7 +14,7 @@ sudo apt-get install zoneminder
 (change ``abc123`` to the root password for mysql you chose)
 ```
 sudo mysql -uroot -pabc123 < /usr/share/zoneminder/db/zm_create.sql
-mysql -uroot -pabc123 -e "grant select,insert,update,delete on zm.* to 'zmuser'@localhost identified by 'zmpass';"
+mysql -uroot -pabc123 -e "grant select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
 ```
 
 **Step 3:** Set up Apache 

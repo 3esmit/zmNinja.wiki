@@ -22,7 +22,7 @@ sudo apt-get install zoneminder
 
 **Step 3:** Grant correct permissions (as new versions need this, while old versions did not)
 ```
-mysql -uroot -pabc123 -e "grant create,select,insert,update,delete on zm.* to 'zmuser'@localhost identified by 'zmpass';"
+mysql -uroot -pabc123 -e "grant select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
 ```
 
 **Step 4:** Upgrade your DB 

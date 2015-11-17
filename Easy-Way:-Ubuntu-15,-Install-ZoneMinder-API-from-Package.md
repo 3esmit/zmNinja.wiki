@@ -23,7 +23,7 @@ sudo apt-get install zoneminder
 If you used a different root DB password in step 1, please replace ```abc123``` below with that password
 ```
 sudo mysql -uroot -pabc123 < /usr/share/zoneminder/db/zm_create.sql
-mysql -uroot -pabc123 -e "select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
+mysql -uroot -pabc123 -e "grant select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
 ```
 You don't really need this, but no harm (needed if you are upgrading)
 ```

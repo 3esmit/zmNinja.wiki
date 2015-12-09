@@ -1,4 +1,6 @@
-Check out the table of contents on the right.
+Check out the table of contents on the right for direct access to sub-topics
+
+[The official zmNinja FAQ] (FAQ) 
 
 [Configuring ZoneMinder with APIs] (https://github.com/pliablepixels/zmNinja/wiki/Configuring-ZoneMinder-with-API)
 

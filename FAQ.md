@@ -1,4 +1,4 @@
-## Everything works! but live streaming does not - either in ZoneMinder or ZMNinja ##
+### Everything works! but live streaming does not - either in ZoneMinder or ZMNinja ###
 Check if streaming works in the web interface. If it does not work, zmNinja won't work either. Fix ZM first
 
 ## Everything works! but live streaming does not  in ZMNinja (works in ZoneMinder) ##

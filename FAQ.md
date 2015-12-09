@@ -7,8 +7,8 @@ Go to zmNinja settings and fix your cgi-bin path. the automatic path that is fil
 
 #### I use self signed certificates with SSL and zmNinja auth doesn't work! (works with http) ####
 
-1) You need to make sure the common name used while generating the cert is the same as the hostname you specify in zmNinja
-2) You need to make sure you import the SSL cert into your phone (if you are using the mobile app).
+* You need to make sure the common name used while generating the cert is the same as the hostname you specify in zmNinja
+* You need to make sure you import the SSL cert into your phone (if you are using the mobile app).
 
 Please read [this] (https://github.com/pliablepixels/zmNinja/blob/master/docs/SSL-Configuration.md)
 

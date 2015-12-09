@@ -64,3 +64,10 @@ Nope. It only sends the latest events. What it does is before sending push notif
 #### Oooh. I have 20 cameras and I have 15 phones. I've registered push on all of them and I love getting notifications ####
 
 Awesome. Happy you liked it. But please help me by configuring zones properly so you don't keep routing a huge number of false alarms to my server. Its running in a VM in an iMac and I'd appreciate you tuning your intervals and zones so my server doesn't die.
+
+
+#### Is this free ####
+
+The source code is free, grab it, compile it, use it.
+The desktop ports are free as of today. I may charge for it some day.
+The mobile ports will be uploaded to the Appstore/Playstore for a fee.

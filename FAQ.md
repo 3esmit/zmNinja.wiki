@@ -22,7 +22,7 @@ Go to developer settings - increase the limit.
 It does. 
 If you need more help, please enable Debug Logs (Developer Settings) then please look at the logs and let me know what you see. 
 
-#### My events is stale ####
+#### My events list is stale - I don't see the latest events ####
 
 Tap on the "..." menu option and tap refresh. Alternately, exit events view, load another view, and go back to events.
 

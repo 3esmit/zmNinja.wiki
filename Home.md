@@ -1,1 +1,1 @@
-Check out the pages on the right
+Check out the table of contents on the right.

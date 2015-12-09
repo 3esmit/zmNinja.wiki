@@ -36,6 +36,14 @@ But it looks really cool, doesn't it?
 The timeline uses [vis.js](http://visjs.org) which renders all events to the DOM at once. It doesn't have the ability for partial rendering triggered on scroll. This means its very expensive and based on my testing more than 200 slows down a mobile device and depending on your desktop speed, you can crank it to 500+ (or more for a more powerful server). You can change the setting of # of events in Developer Settings and experiment
 
 
+#### Pan/Tilt/Zoom doesn't work ####
+
+I don't use PTZ myself, so I've been lazy in testing it. What I have tested so far is Pan works for cameras that support move/moveCon. Tilt/Zoom/Presets support has not been added.
+
+But for this to work, PTZ needs to work in ZM first. Once it works in ZM, try it in ZMNinja. 
+
+I'll add all the other features one day. Not today. Friday, likely.
+
 #### What is this Event Server ####
 
 The Event Server is a contribution I made to ZoneMinder that adds a daemon to the existing list. It listens for new events using shared memory (aka very efficient) and then sends notifications of events to listeners (you can write your own app that listen as well as use zmNinja). This is a chapter on its own, and I have a dedicated page/project for this [here](https://github.com/pliablepixels/zmeventserver). I'd encourage you to install and use it - its very nice.

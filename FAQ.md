@@ -71,3 +71,12 @@ Awesome. Happy you liked it. But please help me by configuring zones properly so
 The source code is free, grab it, compile it, use it.
 The desktop ports are free as of today. I may charge for it some day.
 The mobile ports will be uploaded to the Appstore/Playstore for a fee.
+
+
+#### Who are the developers behind this? ####
+
+Me.
+
+#### Is zmNinja an official ZoneMinder product? ####
+
+No. But the ZM developers are amazing people who have been very helpful.

@@ -22,7 +22,7 @@ sudo apt-get install zoneminder
 
 ```
 sudo mysql -uroot -p < /usr/share/zoneminder/db/zm_create.sql
-mysql -uroot -pabc123 -e "grant select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
+mysql -uroot -p -e "grant select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
 ```
 You don't really need this, but no harm (needed if you are upgrading)
 ```

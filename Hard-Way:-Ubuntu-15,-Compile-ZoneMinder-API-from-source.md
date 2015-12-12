@@ -34,16 +34,16 @@ sudo ./zmlinkcontent.sh
 ```
 
 **Step 5:** Now lets make sure ZM has DB permissions to write to the DB:
-(This assumes your root password is abc123. Please change it if its something else)
+
 ```
-mysql -uroot -pabc123 -e "grant select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
+mysql -uroot -p -e "grant select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
 ```
 
 **Step 6:** Now lets create the DB & its tables that ZM needs
 ```
-mysql -uroot -pabc123 <db/zm_create.sql 
+mysql -uroot -p <db/zm_create.sql 
 ```
-(This assumes your root password is abc123. Please change it if its something else)
+
 
 **Step 7:** Now we need to make sure Ubuntu 15 is able to start/stop zoneminder via systemd:
 ```
@@ -102,7 +102,19 @@ Alias /zm /usr/local/share/zoneminder/www
  sudo chown -R www-data:www-data /usr/local/share/zoneminder/
 ```
 
-**Step 12:** Finally, lets make a config change to apache (needed for htaccess overrides to work for APIs)
+**Step 12**: Edit Timezone in PHP
+
+vi /etc/php5/apache2/php.ini
+Look for [Date] and inside it you will see a date.timezone
+that is commented. remove the comment and specific your timezone.
+Please make sure the timezone is valid (see [this](http://php.net/manual/en/timezones.php))
+
+In my case:
+```
+date.timezone = America/New_York
+```
+
+**Step 13:** Finally, lets make a config change to apache (needed for htaccess overrides to work for APIs)
 Edit  /etc/apache2/apache2.conf and add this:
 
 ```

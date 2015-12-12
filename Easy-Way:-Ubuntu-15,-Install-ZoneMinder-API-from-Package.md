@@ -11,7 +11,7 @@ if you don't have mysql already installed:
 ```
 sudo apt-get install mysql-server 
 ```
-The rest of the tutorial will assume you put **abc123** for mysql root user when asked (you are asked for the mysql root password when installing mysql server).
+This will ask you to set up a master password for the DB (you are asked for the mysql root password when installing mysql server).
 
 **Step 2**: Install ZoneMinder
 ```
@@ -20,9 +20,8 @@ sudo apt-get install zoneminder
 
 **Step 3**: Configure the Database
 
-If you used a different root DB password in step 1, please replace ```abc123``` below with that password
 ```
-sudo mysql -uroot -pabc123 < /usr/share/zoneminder/db/zm_create.sql
+sudo mysql -uroot -p < /usr/share/zoneminder/db/zm_create.sql
 mysql -uroot -pabc123 -e "grant select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
 ```
 You don't really need this, but no harm (needed if you are upgrading)
@@ -54,13 +53,25 @@ We also need to install php5-gd (as of 1.28.107, this is not installed)
 sudo apt-get install php5-gd
 ```
 
-**Step 5**: Restart services
+**Step 5**: Edit Timezone in PHP
+
+vi /etc/php5/apache2/php.ini
+Look for [Date] and inside it you will see a date.timezone
+that is commented. remove the comment and specific your timezone.
+Please make sure the timezone is valid (see [this](http://php.net/manual/en/timezones.php))
+
+In my case:
+```
+date.timezone = America/New_York
+```
+
+**Step 6**: Restart services
 ```
 sudo service apache2 reload
 sudo systemctl restart zoneminder
 ```
 
-**Step 6**: If you have changed your DB login/password
+**Step 7**: If you have changed your DB login/password
 
 If you changed the  DB password **after** installing ZM, the APIs will not be able to connect to the DB.
 

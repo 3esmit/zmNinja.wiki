@@ -22,7 +22,7 @@ sudo apt-get install zoneminder
 
 **Step 3:** Grant correct permissions (as new versions need this, while old versions did not)
 ```
-mysql -uroot -pabc123 -e "grant select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
+mysql -uroot -p -e "grant select,insert,update,delete,create,alter,index,lock tables on zm.* to 'zmuser'@localhost identified by 'zmpass';"
 ```
 
 **Step 4:** Upgrade your DB 
@@ -48,14 +48,26 @@ We also need to install php5-gd (as of 1.28.107, this is not installed)
 sudo apt-get install php5-gd
 ```
 
-**Step 7:** Restart services 
+**Step 7**: Edit Timezone in PHP
+
+vi /etc/php5/apache2/php.ini
+Look for [Date] and inside it you will see a date.timezone
+that is commented. remove the comment and specific your timezone.
+Please make sure the timezone is valid (see [this](http://php.net/manual/en/timezones.php))
+
+In my case:
+```
+date.timezone = America/New_York
+```
+
+**Step 8:** Restart services 
 ```
 sudo service apache2 reload
 sudo systemctl start zoneminder
 ```
 
 
-**Step 8:** Correct your cgi-bin path
+**Step 9:** Correct your cgi-bin path
 
 New versions of the ubuntu package after 1.28 use a different CGI path.
 Load up your ZM web console in a browser
@@ -63,7 +75,7 @@ Load up your ZM web console in a browser
 Make sure 
 Options->Path->PATH_ZMS is set to ``/zm/cgi-bin/nph-zms``
 
-**Step 9:** Restart and make sure its working
+**Step 10:** Restart and make sure its working
 ```
 sudo systemctl restart zoneminder
 ```

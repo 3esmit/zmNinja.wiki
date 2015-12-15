@@ -63,6 +63,19 @@ We also need to install php5-gd (as of 1.28.107, this is not installed)
 sudo apt-get install php5-gd
 ```
 
+**Step 6**: Edit Timezone in PHP
+
+vi /etc/php5/apache2/php.ini
+Look for [Date] and inside it you will see a date.timezone
+that is commented. remove the comment and specific your timezone.
+Please make sure the timezone is valid (see [this](http://php.net/manual/en/timezones.php))
+
+In my case:
+```
+date.timezone = America/New_York
+```
+
+
 restart:
 ```
 sudo service apache2 restart

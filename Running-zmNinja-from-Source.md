@@ -73,7 +73,7 @@ Now edit ionic.project and the in the line that says
 ```
 "proxyUrl": "http://server/zm",
 ```
-replace ``server`` with your ZM hostname or IP. Note that if you are using SSL its important that the hostname matches the common name you used when generating the certificate. For example, if you used a common name of my _server.ddns.net_ and then specified its IP here, SSL would fail.
+replace ``server`` with your ZM hostname or IP. Note that if you are using SSL its important that the hostname matches the common name you used when generating the certificate. For example, if you used a common name of _myserver.ddns.net_ and then specified its IP here, SSL would fail.
 
 What we are doing here is telling ionic to proxy requests to ZM via a proxy server - this is needed so that SSL as well as API authentication works. Plus this is needed to avoid CORS problems in desktops
 

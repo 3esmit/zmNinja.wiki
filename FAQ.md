@@ -16,6 +16,9 @@ Please read [the SSL guide] (https://github.com/pliablepixels/zmNinja/blob/maste
 
 Go to developer settings - increase the limit. 
 
+#### HTTP Basic Auth is not working ####
+
+The login/password fields of zmNinja are not passed on to basic auth. They are for ZM's own OPT_AUTH system. To use basic auth, specify the URLs as user:password@server.com/path in the ZM URL, API URL and cgi-bin URL. Also enable authentication and put in any random login/password in the ZM auth fields (x/x)
 
 #### It doesn't work ####
 

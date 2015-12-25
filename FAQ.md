@@ -5,6 +5,13 @@ Check if streaming works in the web interface. If it does not work, zmNinja won'
 
 Go to zmNinja settings and fix your cgi-bin path. the automatic path that is filled in won't work. Here is a hint, go to zoneminder->options->paths and check the value of the cgi-bin path - your zmNinja path will be "base path of your server" + cgi-bin path. 
 
+
+#### Everything works! but event viewing does not work - I see question marks ####
+
+There are two situations why this may happen
+a) You don't have php5-gd installed (or php-gd). You need this package. For ubuntu it's ``sudo apt-get install php5-gd``. **Make sure you restart apache**.
+b) It's possible you are not using the latest version of ZM and you need to replace your version of ``web/views/image.php`` with [this](https://raw.githubusercontent.com/abishai/ZoneMinder/551194227d35d7eb300a34fb841c2e6106e42083/web/views/image.php) file
+
 #### I use self signed certificates with SSL and zmNinja auth doesn't work! (works with http) ####
 
 Please read [the SSL guide] (https://github.com/pliablepixels/zmNinja/blob/master/docs/SSL-Configuration.md). Summary:

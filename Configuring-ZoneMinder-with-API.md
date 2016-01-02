@@ -1,7 +1,6 @@
-zmNinja uses ZoneMinder APIs. You need to upgrade your ZM to an API version. Instructions for installation are provided below:
+zmNinja uses ZoneMinder APIs. You need to upgrade your ZM to an API version. 1.29 is the first stable version with API support, released on Jan 1 2015. However, any version above 1.28.107 (development snapshot) will work
 
-#####IMPORTANT Note: These are development snapshots
-As of Oct 2015, all API versions are not part of "stable" releases of ZM. They are supposed to be development snapshots, which means if you upgrade, you are using versions that may have problems. So please make sure you are not overwriting any production systems with these releases, unless you are fine with things potentially going wrong
+Instructions for installation are provided below:
 
 ###For Ubuntu 15.x (Ubuntu systems with systemd)
 * [Easy Way: Install from Package] (https://github.com/pliablepixels/zmNinja/wiki/Easy-Way:-Ubuntu-15,-Install-ZoneMinder-API-from-Package) 

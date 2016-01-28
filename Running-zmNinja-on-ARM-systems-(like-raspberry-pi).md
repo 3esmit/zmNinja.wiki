@@ -6,3 +6,5 @@
 apt-get install libnotify-bin libgconf-2-4 libnss3
 ```
 3) Run zmNinja after you unzip the package 
+
+Note: The system had X11, Firefox/iceweasel installed. You need a GUI stack on your system

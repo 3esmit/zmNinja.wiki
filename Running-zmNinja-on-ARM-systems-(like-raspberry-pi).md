@@ -1,4 +1,4 @@
-(Thanks to a IRC user who tried it)
+(Thanks to an IRC user who tried it)
 
 1) Download the linux-arm package zip of zmNinja
 2) You need to install some dependencies

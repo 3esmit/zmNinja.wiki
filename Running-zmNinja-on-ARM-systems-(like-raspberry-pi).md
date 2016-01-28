@@ -1,0 +1,7 @@
+(Thanks to a IRC user who tried it)
+
+1) Download the linux-arm package of zmNinja
+2) You need to install some dependencies
+```
+"apt-get install libnotify-bin libgconf-2-4 libnss3"
+```

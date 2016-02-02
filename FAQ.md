@@ -14,6 +14,7 @@ There are two situations why this may happen
 
 #### I use self signed certificates with SSL and zmNinja auth doesn't work! (works with http) ####
 
+**Starting release 1.0.6, you no longer need to install SSL certificates on the phone**. If you are running a version less than 1.0.6 the stuff below applies:
 Please read [the SSL guide] (https://github.com/pliablepixels/zmNinja/blob/master/docs/SSL-Configuration.md). Summary:
 * You need to make sure the common name used while generating the cert is the same as the hostname you specify in zmNinja
 * You need to make sure you import the SSL cert into your phone (if you are using the mobile app).

@@ -112,7 +112,7 @@ If it responds with something like:
 
 ###Make sure you can view Monitor View
 1. Open up ZM, configure your monitors and verify you can view Monitor feeds. 
-2. If not, open up ZM console in your browser, go to ``Options->Path`` and make sure ``PATH_ZMS`` is set to ``/zm/cgi-bin/nph-zms`` and restart ZM (you should not need to do this for packages, as this should automatically work)
+2. If not, open up ZM console in your browser, go to ``Options->Path`` and make sure ``PATH_ZMS`` is set to ``/zm/cgi-bin/nph-zms`` and restart ZM 
 
 ###Make sure ZM and APIs work with security:
 1. Enable OPT_AUTH in ZM

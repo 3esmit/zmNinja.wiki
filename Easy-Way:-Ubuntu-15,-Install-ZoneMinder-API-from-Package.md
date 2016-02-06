@@ -17,6 +17,7 @@ This will ask you to set up a master password for the DB (you are asked for the 
 ```
 sudo apt-get install zoneminder
 ```
+(Note this step will result in a zmuser error - please ignore it)
 
 **Step 3**: Configure the Database
 

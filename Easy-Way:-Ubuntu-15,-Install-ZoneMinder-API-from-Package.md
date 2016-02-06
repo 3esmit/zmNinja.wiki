@@ -4,7 +4,7 @@
 
 **Step 1**: Make sure we add the correct packages
 ```
-sudo  add-apt-repository ppa:iconnor/zoneminder-master
+sudo  add-apt-repository ppa:iconnor/zoneminder
 sudo apt-get update
 ```
 if you don't have mysql already installed:

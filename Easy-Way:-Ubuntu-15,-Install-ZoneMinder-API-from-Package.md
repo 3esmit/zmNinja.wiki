@@ -35,7 +35,7 @@ sudo /usr/bin/zmupdate.pl
 sudo systemctl enable zoneminder
 sudo a2enconf zoneminder
 sudo a2enmod cgi
-sudo chown -R www-data:www-data /usr/share/zoneminder/
+sudo chown -R www-data:www-data /usr/share/zoneminder/www/api
 ```
 
 We need this for API routing to work:

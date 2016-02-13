@@ -4,8 +4,10 @@
 ```
 su - root
 cd /usr/share/zoneminder/www
-``
+```
+
 If you have an api directory there, rename it, if it doesn't exist don't worry
+
 ```
 mv api api_old
 mkdir api

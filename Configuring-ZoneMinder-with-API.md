@@ -10,6 +10,9 @@ Instructions for installation are provided below:
 ###For Ubuntu 14.x (Ubuntu systems with systemV)
 * [Easy Way: Install from Package] (https://github.com/pliablepixels/zmNinja/wiki/Easy-Way:-Ubuntu-14,-Install-ZoneMinder-API-from-Package)
 
+###For Debian 8, till an API version is released
+* [Getting APIs to work on Debian 8]
+
 ###For CentOS or Fedora
 Note: **The APIs will NOT work on CentOS 6** -- they require PHP 5.4 which is only available with CentOS 7.
 * As of Sep 1 2015, knnnigget has released a testing branch of zmrepo. If you are already using zmrepo, edit this file: ```/etc/yum.repos.d/zmrepo-centos-testing.repo``` (for centOS) or ```/etc/yum.repos.d/zmrepo-fedora-testing.repo``` (for Fedora)  and change the line ```enabled=0``` to ```enabled=1```

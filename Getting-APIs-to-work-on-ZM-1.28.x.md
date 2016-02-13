@@ -1,4 +1,4 @@
-**This has been tested on a Debian 8 system with ZM installed using the "Easy Way" wiki instructions.**
+**This has been tested on a Debian 8 system with ZM installed using the ["Easy Way"](https://wiki.zoneminder.com/Debian_8.1_64-bit_with_Zoneminder_1.28.1_the_Easy_Way) wiki instructions.**
 **Please make sure ZM is working properly before you attempt this**
 
 ```

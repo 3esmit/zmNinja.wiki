@@ -11,7 +11,7 @@ Instructions for installation are provided below:
 * [Easy Way: Install from Package] (https://github.com/pliablepixels/zmNinja/wiki/Easy-Way:-Ubuntu-14,-Install-ZoneMinder-API-from-Package)
 
 ###For Debian 8, till an API version is released
-* [Getting APIs to work on Debian 8]
+* [Getting APIs to work on Debian 8](https://github.com/pliablepixels/zmNinja/wiki/Getting-APIs-to-work-on-ZM-1.28.x)
 
 ###For CentOS or Fedora
 Note: **The APIs will NOT work on CentOS 6** -- they require PHP 5.4 which is only available with CentOS 7.

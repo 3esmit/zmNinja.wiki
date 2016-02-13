@@ -1,5 +1,13 @@
+** Instructions to get APIs working on ZM 1.28.x, till a debian port is released ***
+
 **This has been tested on a Debian 8 system with ZM installed using the ["Easy Way"](https://wiki.zoneminder.com/Debian_8.1_64-bit_with_Zoneminder_1.28.1_the_Easy_Way) wiki instructions.**
 **Please make sure ZM is working properly before you attempt this**
+
+
+> Note: zmNinja will work after you make these changes, but there are still some important changes (not related to APIs)
+> in 1.29 that are not going to be there in your install. So I'm not going to be able to support you as far as zmNinja
+> goes. Specifically, Android users, please make sure you enable the zmNinja option in Dev Settings that exits the app when switching to the background, or you are going to have a lot of data consumption in the background 
+
 
 ```
 su - root

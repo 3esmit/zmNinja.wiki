@@ -51,7 +51,7 @@ a2enmod rewrite
 service apache2 restart
 ```
 
-**Very important***: The API layer assumes the zm DB has a user of ``zmuser`` and password of ``zmpass``. If you have changed this in your instance, edit ``app/Config/database.php`` and around line 71, change the credentials. 
+**Very important**: The API layer assumes the zm DB has a user of ``zmuser`` and password of ``zmpass``. If you have changed this in your instance, edit ``app/Config/database.php`` and around line 71, change the credentials. 
 
 
 open your browser and type in 

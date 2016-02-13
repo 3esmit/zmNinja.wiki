@@ -68,7 +68,7 @@ Now try
 http://serverip/zm/api/host/getVersion.json
 ```
 
-See 1.29? Good. 
+See 1.29? Good. (Note it is just masquerading as 1.29 in the API layer to keep zmNinja happy. You are still running 1.28.x)
 
 Note that if you have ZM_AUTH enabled, you need to login in another tab or APIs will fail with an unauthorized message.
 

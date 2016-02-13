@@ -1,4 +1,4 @@
-zmNinja uses ZoneMinder APIs. You need to upgrade your ZM to an API version. 1.29 is the first stable version with API support, released on Jan 1 2016. However, any version above 1.28.107 (development snapshot) will work
+zmNinja uses ZoneMinder APIs. You need to upgrade your ZM to an API version. 1.29 is the first stable version with API support, released on Jan 1 2016. 
 
 Instructions for installation are provided below:
 

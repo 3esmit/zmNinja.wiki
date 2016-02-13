@@ -37,7 +37,7 @@ Make sure this is in there. If not, add it to the end. This is important or your
 </Directory>
 ```
 
-Set up perms in apache
+enable rewrite module:
 
 ```
 a2enmod rewrite

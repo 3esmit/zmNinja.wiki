@@ -65,4 +65,4 @@ See 1.29? Good.
 
 Note that if you have ZM_AUTH enabled, you need to login in another tab or APIs will fail with an unauthorized message.
 
-Read the API validation docs for more tests.
+Read the [API validation](https://github.com/pliablepixels/zmNinja/wiki/Easy-Way:-Ubuntu-15,-Install-ZoneMinder-API-from-Package#make-sure-zm-and-apis-work-with-security) docs for more tests.

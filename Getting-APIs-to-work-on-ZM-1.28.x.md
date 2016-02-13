@@ -34,7 +34,7 @@ Fix permissions:
 chown -R www-data:www-data *
 ```
 
-Edit your zoneminder.conf- should be in ``/etc/apache2/conf-available/zoneminder.conf``
+Edit your zoneminder.conf - should be in ``/etc/apache2/conf-available/zoneminder.conf``
 
 Make sure this is in there. If not, add it to the end. This is important or your api path won't work
 

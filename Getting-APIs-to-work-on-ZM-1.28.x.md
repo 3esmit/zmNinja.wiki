@@ -60,7 +60,7 @@ open your browser and type in
 http://serverip/zm/api
 ```
 Do you see green? Good.
-Do you see red? Tell Pliablepixels
+Do you see red? Post [here](https://forums.zoneminder.com/viewtopic.php?f=32&t=24293)
 
 Now try
 
